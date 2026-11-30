@@ -1,0 +1,22 @@
+{
+    "display_name": "POT 6 Click",
+    "name": "mikroe.click.pot6",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7119",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "POT 6 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.POT6",
+                "subdir_name": "lib_pot6",
+                "path": "POT 6 Click/data/lib_pot6"
+            }
+        ]
+    }
+}
