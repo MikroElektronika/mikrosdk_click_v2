@@ -5,6 +5,8 @@
 **Updates by date of commit:**
 
 ### 2026
+#### December
++ **[20261201](#20261201)**
 #### November
 + **[20261130](#20261130)**
 + **[20261126](#20261126)**
@@ -438,6 +440,16 @@
 
 ---
 ---
+---
+
+## `20261201`
+
+*Following Click boards have been added:*
+
++ `Silent Step 6 Click`
+
+**[BACK TO TOP](#changelog)**
+
 ---
 
 ## `20261130`

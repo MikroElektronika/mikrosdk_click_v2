@@ -1,0 +1,22 @@
+{
+    "display_name": "Silent Step 6 Click",
+    "name": "mikroe.click.silentstep6",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7143",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Silent Step 6 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.SilentStep6",
+                "subdir_name": "lib_silentstep6",
+                "path": "Silent Step 6 Click/data/lib_silentstep6"
+            }
+        ]
+    }
+}
