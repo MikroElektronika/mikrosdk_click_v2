@@ -1,0 +1,22 @@
+{
+    "display_name": "Accel 38 Click",
+    "name": "mikroe.click.accel38",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7156",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Accel 38 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.Accel38",
+                "subdir_name": "lib_accel38",
+                "path": "Accel 38 Click/data/lib_accel38"
+            }
+        ]
+    }
+}
