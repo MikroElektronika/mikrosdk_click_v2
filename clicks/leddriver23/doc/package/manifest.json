@@ -1,0 +1,22 @@
+{
+    "display_name": "LED Driver 23 Click",
+    "name": "mikroe.click.leddriver23",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7149",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "LED Driver 23 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.LEDDriver23",
+                "subdir_name": "lib_leddriver23",
+                "path": "LED Driver 23 Click/data/lib_leddriver23"
+            }
+        ]
+    }
+}

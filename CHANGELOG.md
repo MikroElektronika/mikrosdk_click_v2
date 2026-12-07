@@ -449,6 +449,7 @@
 *Following Click boards have been added:*
 
 + `Smart NFC 2 Click`
++ `LED Driver 23 Click`
 
 **[BACK TO TOP](#changelog)**
 
