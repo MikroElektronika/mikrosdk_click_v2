@@ -6,6 +6,7 @@
 
 ### 2026
 #### December
++ **[20261207](#20261207)**
 + **[20261203](#20261203)**
 + **[20261201](#20261201)**
 #### November
@@ -441,6 +442,16 @@
 
 ---
 ---
+---
+
+## `20261207`
+
+*Following Click boards have been added:*
+
++ `Smart NFC 2 Click`
+
+**[BACK TO TOP](#changelog)**
+
 ---
 
 ## `20261203`

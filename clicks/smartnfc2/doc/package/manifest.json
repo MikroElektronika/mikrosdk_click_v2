@@ -1,0 +1,22 @@
+{
+    "display_name": "Smart NFC 2 Click",
+    "name": "mikroe.click.smartnfc2",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7142",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Smart NFC 2 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.SmartNFC2",
+                "subdir_name": "lib_smartnfc2",
+                "path": "Smart NFC 2 Click/data/lib_smartnfc2"
+            }
+        ]
+    }
+}
