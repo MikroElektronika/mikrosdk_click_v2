@@ -1,0 +1,22 @@
+{
+    "display_name": "Proteus-III Click",
+    "name": "mikroe.click.proteusiii",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7158",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Proteus-III Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.ProteusIII",
+                "subdir_name": "lib_proteusiii",
+                "path": "Proteus-III Click/data/lib_proteusiii"
+            }
+        ]
+    }
+}
