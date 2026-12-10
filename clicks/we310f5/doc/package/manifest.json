@@ -1,0 +1,22 @@
+{
+    "display_name": "WE310F5 Click",
+    "name": "mikroe.click.we310f5",
+    "type": "click",
+    "version": "2.2.1",
+    "pid": "MIKROE-6906",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "WE310F5 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.WE310F5",
+                "subdir_name": "lib_we310f5",
+                "path": "WE310F5 Click/data/lib_we310f5"
+            }
+        ]
+    }
+}
