@@ -1,0 +1,22 @@
+{
+    "display_name": "Smart UPS Click",
+    "name": "mikroe.click.smartups",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7060",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Smart UPS Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.SmartUPS",
+                "subdir_name": "lib_smartups",
+                "path": "Smart UPS Click/data/lib_smartups"
+            }
+        ]
+    }
+}
