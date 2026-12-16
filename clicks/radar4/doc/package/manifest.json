@@ -1,0 +1,22 @@
+{
+    "display_name": "Radar 4 Click",
+    "name": "mikroe.click.radar4",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7056",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Radar 4 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.Radar4",
+                "subdir_name": "lib_radar4",
+                "path": "Radar 4 Click/data/lib_radar4"
+            }
+        ]
+    }
+}
