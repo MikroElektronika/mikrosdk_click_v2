@@ -453,9 +453,7 @@
 
 *Following Click boards have been added:*
 
-+ `GNSS 19 K5-RTK Click`
-+ `GNSS 19 K5-SF Click`
-+ `GNSS 19 SY-D Click`
++ `Hall Switch 7 Click`
 
 **[BACK TO TOP](#changelog)**
 

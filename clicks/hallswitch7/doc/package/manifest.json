@@ -1,0 +1,22 @@
+{
+    "display_name": "Hall Switch 7 Click",
+    "name": "mikroe.click.hallswitch7",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7062",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Hall Switch 7 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.HallSwitch7",
+                "subdir_name": "lib_hallswitch7",
+                "path": "Hall Switch 7 Click/data/lib_hallswitch7"
+            }
+        ]
+    }
+}

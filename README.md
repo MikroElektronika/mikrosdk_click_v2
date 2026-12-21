@@ -429,51 +429,50 @@ A full list of Clicks available in this repository is defined below:
 | GNSS 14 Click | [Click Here](./clicks/gnss14) | GNSS 15 Click | [Click Here](./clicks/gnss15) |
 | GNSS 16 Click | [Click Here](./clicks/gnss16) | GNSS 17 Click | [Click Here](./clicks/gnss17) |
 | GNSS 18 Click | [Click Here](./clicks/gnss18) | GNSS 19 K5-D Click | [Click Here](./clicks/gnss19k5d) |
-| GNSS 19 K5-RTK Click | [Click Here](./clicks/gnss19k5rtk) | GNSS 19 K5-SF Click | [Click Here](./clicks/gnss19k5sf) |
-| GNSS 19 SY-D Click | [Click Here](./clicks/gnss19syd) | GNSS 2 Click | [Click Here](./clicks/gnss2) |
-| GNSS 20 Click | [Click Here](./clicks/gnss20) | GNSS 21 Click | [Click Here](./clicks/gnss21) |
-| GNSS 22 Click | [Click Here](./clicks/gnss22) | GNSS 23 Click | [Click Here](./clicks/gnss23) |
-| GNSS 24 Click | [Click Here](./clicks/gnss24) | GNSS 25 Click | [Click Here](./clicks/gnss25) |
-| GNSS 26 Click | [Click Here](./clicks/gnss26) | GNSS 27 Click | [Click Here](./clicks/gnss27) |
-| GNSS 28 Click | [Click Here](./clicks/gnss28) | GNSS3 Click | [Click Here](./clicks/gnss3) |
-| GNSS4 Click | [Click Here](./clicks/gnss4) | GNSS 5 Click | [Click Here](./clicks/gnss5) |
-| GNSS 6 Click | [Click Here](./clicks/gnss6) | GNSS 7 Click | [Click Here](./clicks/gnss7) |
-| GNSS 8 Click | [Click Here](./clicks/gnss8) | GNSS 9 Click | [Click Here](./clicks/gnss9) |
-| GNSS Antenna Board | [Click Here](./clicks/gnssantenna) | GNSS MAX Click | [Click Here](./clicks/gnssmax) |
-| GNSS MAX 2 Click | [Click Here](./clicks/gnssmax2) | GNSS MAX 3 Click | [Click Here](./clicks/gnssmax3) |
-| GNSS MAX 4 Click | [Click Here](./clicks/gnssmax4) | GNSS RTK Click | [Click Here](./clicks/gnssrtk) |
-| GNSS RTK 2 Click | [Click Here](./clicks/gnssrtk2) | GNSS RTK 3 DA Click | [Click Here](./clicks/gnssrtk3da) |
-| GNSS RTK 3 EA Click | [Click Here](./clicks/gnssrtk3ea) | GNSS RTK 4 Click | [Click Here](./clicks/gnssrtk4) |
-| GNSS RTK 5 Click | [Click Here](./clicks/gnssrtk5) | GNSS ZOE Click | [Click Here](./clicks/gnsszoe) |
-| GPS Click | [Click Here](./clicks/gps) | GPS 3 Click | [Click Here](./clicks/gps3) |
-| GPS 4 Click | [Click Here](./clicks/gps4) | GPS 5 Click | [Click Here](./clicks/gps5) |
-| GPS 6 Click | [Click Here](./clicks/gps6) | Grid-Eye Click | [Click Here](./clicks/grideye) |
-| Grid-EYE 2 Click | [Click Here](./clicks/grideye2) | Grid-EYE 3 Click | [Click Here](./clicks/grideye3) |
-| GSM Click | [Click Here](./clicks/gsm) | GSM 2 Click | [Click Here](./clicks/gsm2) |
-| GSM 3 Click | [Click Here](./clicks/gsm3) | GSM 4 Click | [Click Here](./clicks/gsm4) |
-| GSM 5 Click | [Click Here](./clicks/gsm5) | GSM GNSS Click | [Click Here](./clicks/gsmgnss) |
-| GSM GNSS 2 Click | [Click Here](./clicks/gsmgnss2) | GSM-GPS Click | [Click Here](./clicks/gsmgps) |
-| GSR Click | [Click Here](./clicks/gsr) | Gyro Click | [Click Here](./clicks/gyro) |
-| Gyro 2 Click | [Click Here](./clicks/gyro2) | Gyro 3 Click | [Click Here](./clicks/gyro3) |
-| Gyro 4 Click | [Click Here](./clicks/gyro4) | Gyro 5 Click | [Click Here](./clicks/gyro5) |
-| Gyro 6 Click | [Click Here](./clicks/gyro6) | Gyro 7 Click | [Click Here](./clicks/gyro7) |
-| Gyro 8 Click | [Click Here](./clicks/gyro8) | Gyro 9 Click | [Click Here](./clicks/gyro9) |
-| Hall Current Click | [Click Here](./clicks/hallcurrent) | Hall Current 10 Click | [Click Here](./clicks/hallcurrent10) |
-| Hall Current 11 Click | [Click Here](./clicks/hallcurrent11) | Hall Current 12 Click | [Click Here](./clicks/hallcurrent12) |
-| Hall Current 13 Click | [Click Here](./clicks/hallcurrent13) | Hall Current 14 Click | [Click Here](./clicks/hallcurrent14) |
-| Hall Current 15 Click | [Click Here](./clicks/hallcurrent15) | Hall Current 16 Click | [Click Here](./clicks/hallcurrent16) |
-| Hall Current 17 Click | [Click Here](./clicks/hallcurrent17) | Hall Current 18 Click | [Click Here](./clicks/hallcurrent18) |
-| Hall Current 19 Click | [Click Here](./clicks/hallcurrent19) | Hall Current 2 Click | [Click Here](./clicks/hallcurrent2) |
-| Hall Current 20 Click | [Click Here](./clicks/hallcurrent20) | Hall Current 21 Click | [Click Here](./clicks/hallcurrent21) |
-| Hall Current 22 Click | [Click Here](./clicks/hallcurrent22) | Hall Current 23 Click | [Click Here](./clicks/hallcurrent23) |
-| Hall Current 24 Click | [Click Here](./clicks/hallcurrent24) | Hall Current 25 Click | [Click Here](./clicks/hallcurrent25) |
-| Hall Current 27 Click | [Click Here](./clicks/hallcurrent27) | Hall Current 3 Click | [Click Here](./clicks/hallcurrent3) |
-| Hall Current 4 Click | [Click Here](./clicks/hallcurrent4) | Hall Current 5 Click | [Click Here](./clicks/hallcurrent5) |
-| Hall Current 6 Click | [Click Here](./clicks/hallcurrent6) | Hall Current 7 Click | [Click Here](./clicks/hallcurrent7) |
-| Hall Current 8 120A Click | [Click Here](./clicks/hallcurrent8120a) | Hall Current 8 25A Click | [Click Here](./clicks/hallcurrent825a) |
-| Hall Current 9 Click | [Click Here](./clicks/hallcurrent9) | Hall Switch Click | [Click Here](./clicks/hallswitch) |
-| Hall Switch 2 Click | [Click Here](./clicks/hallswitch2) | Hall Switch 3 Click | [Click Here](./clicks/hallswitch3) |
-| Hall Switch 5 Click | [Click Here](./clicks/hallswitch5) | Hall Switch 6 Click | [Click Here](./clicks/hallswitch6) |
+| GNSS 2 Click | [Click Here](./clicks/gnss2) | GNSS 20 Click | [Click Here](./clicks/gnss20) |
+| GNSS 21 Click | [Click Here](./clicks/gnss21) | GNSS 22 Click | [Click Here](./clicks/gnss22) |
+| GNSS 23 Click | [Click Here](./clicks/gnss23) | GNSS 24 Click | [Click Here](./clicks/gnss24) |
+| GNSS 25 Click | [Click Here](./clicks/gnss25) | GNSS 26 Click | [Click Here](./clicks/gnss26) |
+| GNSS 27 Click | [Click Here](./clicks/gnss27) | GNSS 28 Click | [Click Here](./clicks/gnss28) |
+| GNSS3 Click | [Click Here](./clicks/gnss3) | GNSS4 Click | [Click Here](./clicks/gnss4) |
+| GNSS 5 Click | [Click Here](./clicks/gnss5) | GNSS 6 Click | [Click Here](./clicks/gnss6) |
+| GNSS 7 Click | [Click Here](./clicks/gnss7) | GNSS 8 Click | [Click Here](./clicks/gnss8) |
+| GNSS 9 Click | [Click Here](./clicks/gnss9) | GNSS Antenna Board | [Click Here](./clicks/gnssantenna) |
+| GNSS MAX Click | [Click Here](./clicks/gnssmax) | GNSS MAX 2 Click | [Click Here](./clicks/gnssmax2) |
+| GNSS MAX 3 Click | [Click Here](./clicks/gnssmax3) | GNSS MAX 4 Click | [Click Here](./clicks/gnssmax4) |
+| GNSS RTK Click | [Click Here](./clicks/gnssrtk) | GNSS RTK 2 Click | [Click Here](./clicks/gnssrtk2) |
+| GNSS RTK 3 DA Click | [Click Here](./clicks/gnssrtk3da) | GNSS RTK 3 EA Click | [Click Here](./clicks/gnssrtk3ea) |
+| GNSS RTK 4 Click | [Click Here](./clicks/gnssrtk4) | GNSS RTK 5 Click | [Click Here](./clicks/gnssrtk5) |
+| GNSS ZOE Click | [Click Here](./clicks/gnsszoe) | GPS Click | [Click Here](./clicks/gps) |
+| GPS 3 Click | [Click Here](./clicks/gps3) | GPS 4 Click | [Click Here](./clicks/gps4) |
+| GPS 5 Click | [Click Here](./clicks/gps5) | GPS 6 Click | [Click Here](./clicks/gps6) |
+| Grid-Eye Click | [Click Here](./clicks/grideye) | Grid-EYE 2 Click | [Click Here](./clicks/grideye2) |
+| Grid-EYE 3 Click | [Click Here](./clicks/grideye3) | GSM Click | [Click Here](./clicks/gsm) |
+| GSM 2 Click | [Click Here](./clicks/gsm2) | GSM 3 Click | [Click Here](./clicks/gsm3) |
+| GSM 4 Click | [Click Here](./clicks/gsm4) | GSM 5 Click | [Click Here](./clicks/gsm5) |
+| GSM GNSS Click | [Click Here](./clicks/gsmgnss) | GSM GNSS 2 Click | [Click Here](./clicks/gsmgnss2) |
+| GSM-GPS Click | [Click Here](./clicks/gsmgps) | GSR Click | [Click Here](./clicks/gsr) |
+| Gyro Click | [Click Here](./clicks/gyro) | Gyro 2 Click | [Click Here](./clicks/gyro2) |
+| Gyro 3 Click | [Click Here](./clicks/gyro3) | Gyro 4 Click | [Click Here](./clicks/gyro4) |
+| Gyro 5 Click | [Click Here](./clicks/gyro5) | Gyro 6 Click | [Click Here](./clicks/gyro6) |
+| Gyro 7 Click | [Click Here](./clicks/gyro7) | Gyro 8 Click | [Click Here](./clicks/gyro8) |
+| Gyro 9 Click | [Click Here](./clicks/gyro9) | Hall Current Click | [Click Here](./clicks/hallcurrent) |
+| Hall Current 10 Click | [Click Here](./clicks/hallcurrent10) | Hall Current 11 Click | [Click Here](./clicks/hallcurrent11) |
+| Hall Current 12 Click | [Click Here](./clicks/hallcurrent12) | Hall Current 13 Click | [Click Here](./clicks/hallcurrent13) |
+| Hall Current 14 Click | [Click Here](./clicks/hallcurrent14) | Hall Current 15 Click | [Click Here](./clicks/hallcurrent15) |
+| Hall Current 16 Click | [Click Here](./clicks/hallcurrent16) | Hall Current 17 Click | [Click Here](./clicks/hallcurrent17) |
+| Hall Current 18 Click | [Click Here](./clicks/hallcurrent18) | Hall Current 19 Click | [Click Here](./clicks/hallcurrent19) |
+| Hall Current 2 Click | [Click Here](./clicks/hallcurrent2) | Hall Current 20 Click | [Click Here](./clicks/hallcurrent20) |
+| Hall Current 21 Click | [Click Here](./clicks/hallcurrent21) | Hall Current 22 Click | [Click Here](./clicks/hallcurrent22) |
+| Hall Current 23 Click | [Click Here](./clicks/hallcurrent23) | Hall Current 24 Click | [Click Here](./clicks/hallcurrent24) |
+| Hall Current 25 Click | [Click Here](./clicks/hallcurrent25) | Hall Current 27 Click | [Click Here](./clicks/hallcurrent27) |
+| Hall Current 3 Click | [Click Here](./clicks/hallcurrent3) | Hall Current 4 Click | [Click Here](./clicks/hallcurrent4) |
+| Hall Current 5 Click | [Click Here](./clicks/hallcurrent5) | Hall Current 6 Click | [Click Here](./clicks/hallcurrent6) |
+| Hall Current 7 Click | [Click Here](./clicks/hallcurrent7) | Hall Current 8 120A Click | [Click Here](./clicks/hallcurrent8120a) |
+| Hall Current 8 25A Click | [Click Here](./clicks/hallcurrent825a) | Hall Current 9 Click | [Click Here](./clicks/hallcurrent9) |
+| Hall Switch Click | [Click Here](./clicks/hallswitch) | Hall Switch 2 Click | [Click Here](./clicks/hallswitch2) |
+| Hall Switch 3 Click | [Click Here](./clicks/hallswitch3) | Hall Switch 5 Click | [Click Here](./clicks/hallswitch5) |
+| Hall Switch 6 Click | [Click Here](./clicks/hallswitch6) | Hall Switch 7 Click | [Click Here](./clicks/hallswitch7) |
 | HAPTIC Click | [Click Here](./clicks/haptic) | HAPTIC 2 Click | [Click Here](./clicks/haptic2) |
 | Haptic 3 Click | [Click Here](./clicks/haptic3) | Haptic 4 Click | [Click Here](./clicks/haptic4) |
 | Haptic 5 Click | [Click Here](./clicks/haptic5) | Haptic 6 Click | [Click Here](./clicks/haptic6) |
