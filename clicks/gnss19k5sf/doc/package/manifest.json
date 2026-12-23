@@ -1,0 +1,22 @@
+{
+    "display_name": "GNSS 19 K5-SF Click",
+    "name": "mikroe.click.gnss19k5sf",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7070",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "GNSS 19 K5-SF Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.GNSS19K5SF",
+                "subdir_name": "lib_gnss19k5sf",
+                "path": "GNSS 19 K5-SF Click/data/lib_gnss19k5sf"
+            }
+        ]
+    }
+}
