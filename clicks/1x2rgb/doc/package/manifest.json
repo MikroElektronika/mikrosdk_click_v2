@@ -1,0 +1,22 @@
+{
+    "display_name": "1x2 RGB Click",
+    "name": "mikroe.click.1x2rgb",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7141",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "1x2 RGB Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.1x2RGB",
+                "subdir_name": "lib_c1x2rgb",
+                "path": "1x2 RGB Click/data/lib_c1x2rgb"
+            }
+        ]
+    }
+}
