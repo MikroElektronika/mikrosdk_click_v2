@@ -1,0 +1,22 @@
+{
+    "display_name": "Line Follower 2 Click",
+    "name": "mikroe.click.linefollower2",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7101",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Line Follower 2 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.LineFollower2",
+                "subdir_name": "lib_linefollower2",
+                "path": "Line Follower 2 Click/data/lib_linefollower2"
+            }
+        ]
+    }
+}
