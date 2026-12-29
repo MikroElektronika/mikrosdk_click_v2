@@ -1,0 +1,22 @@
+{
+    "display_name": "PS 2 Click",
+    "name": "mikroe.click.ps2",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-1576",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "PS 2 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.PS2",
+                "subdir_name": "lib_ps2",
+                "path": "PS 2 Click/data/lib_ps2"
+            }
+        ]
+    }
+}
