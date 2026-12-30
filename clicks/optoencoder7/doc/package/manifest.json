@@ -1,0 +1,22 @@
+{
+    "display_name": "Opto Encoder 7 Click",
+    "name": "mikroe.click.optoencoder7",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7126",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Opto Encoder 7 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.OptoEncoder7",
+                "subdir_name": "lib_optoencoder7",
+                "path": "Opto Encoder 7 Click/data/lib_optoencoder7"
+            }
+        ]
+    }
+}
