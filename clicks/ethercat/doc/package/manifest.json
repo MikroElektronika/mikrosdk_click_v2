@@ -1,0 +1,22 @@
+{
+    "display_name": "EtherCAT Click",
+    "name": "mikroe.click.ethercat",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-2851",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "EtherCAT Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.EtherCAT",
+                "subdir_name": "lib_ethercat",
+                "path": "EtherCAT Click/data/lib_ethercat"
+            }
+        ]
+    }
+}

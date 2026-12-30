@@ -381,454 +381,455 @@ A full list of Clicks available in this repository is defined below:
 | Environment 5 Click | [Click Here](./clicks/environment5) | Environment 6 Click | [Click Here](./clicks/environment6) |
 | Environment 7 Click | [Click Here](./clicks/environment7) | EPOS Module Click | [Click Here](./clicks/eposmodule) |
 | ESP8684 Click | [Click Here](./clicks/esp8684) | ETH Click | [Click Here](./clicks/eth) |
-| ETH 3 Click | [Click Here](./clicks/eth3) | ETH WIZ Click | [Click Here](./clicks/ethwiz) |
-| ETH WIZ 3 Click | [Click Here](./clicks/ethwiz3) | EVC Click | [Click Here](./clicks/evc) |
-| Excelon LP Click | [Click Here](./clicks/excelonlp) | Excelon-Ultra Click | [Click Here](./clicks/excelonultra) |
-| Expand Click | [Click Here](./clicks/expand) | Expand 10 Click | [Click Here](./clicks/expand10) |
-| Expand 11 Click | [Click Here](./clicks/expand11) | Expand 12 Click | [Click Here](./clicks/expand12) |
-| Expand 13 Click | [Click Here](./clicks/expand13) | Expand 14 Click | [Click Here](./clicks/expand14) |
-| Expand 15 Click | [Click Here](./clicks/expand15) | Expand 16 Click | [Click Here](./clicks/expand16) |
-| Expand 17 Click | [Click Here](./clicks/expand17) | Expand 18 Click | [Click Here](./clicks/expand18) |
-| Expand 19 Click | [Click Here](./clicks/expand19) | Expand 2 Click | [Click Here](./clicks/expand2) |
-| Expand 20 Click | [Click Here](./clicks/expand20) | Expand 3 Click | [Click Here](./clicks/expand3) |
-| Expand 4 Click | [Click Here](./clicks/expand4) | Expand 5 Click | [Click Here](./clicks/expand5) |
-| Expand 6 Click | [Click Here](./clicks/expand6) | Expand 7 Click | [Click Here](./clicks/expand7) |
-| Expand 8 Click | [Click Here](./clicks/expand8) | Expand 9 Click | [Click Here](./clicks/expand9) |
-| EZO Carrier DO Click | [Click Here](./clicks/ezocarrierdo) | EZO Carrier EC Click | [Click Here](./clicks/ezocarrierec) |
-| EZO Carrier ORP Click | [Click Here](./clicks/ezocarrierorp) | EZO Carrier pH Click | [Click Here](./clicks/ezocarrierph) |
-| EZO Carrier RTD Click | [Click Here](./clicks/ezocarrierrtd) | Fan Click | [Click Here](./clicks/fan) |
-| Fan 2 Click | [Click Here](./clicks/fan2) | Fan 3 Click | [Click Here](./clicks/fan3) |
-| FAN 4 Click | [Click Here](./clicks/fan4) | Fan 5 Click | [Click Here](./clicks/fan5) |
-| Fan 6 Click | [Click Here](./clicks/fan6) | FAN 8 Click | [Click Here](./clicks/fan8) |
-| Fan 9 Click | [Click Here](./clicks/fan9) | Fever Click | [Click Here](./clicks/fever) |
-| Fiber Opt Click | [Click Here](./clicks/fiberopt) | Fingerprint 2 Click | [Click Here](./clicks/fingerprint2) |
-| Fingerprint 3 Click | [Click Here](./clicks/fingerprint3) | Fingerprint 4 Click | [Click Here](./clicks/fingerprint4) |
-| Fingerprint 5 Click | [Click Here](./clicks/fingerprint5) | FLAME Click | [Click Here](./clicks/flame) |
-| Flash Click | [Click Here](./clicks/flash) | Flash 10 Click | [Click Here](./clicks/flash10) |
-| Flash 11 Click | [Click Here](./clicks/flash11) | Flash 12 Click | [Click Here](./clicks/flash12) |
-| Flash 13 Click | [Click Here](./clicks/flash13) | Flash 14 Click | [Click Here](./clicks/flash14) |
-| Flash 15 Click | [Click Here](./clicks/flash15) | Flash 2 Click | [Click Here](./clicks/flash2) |
-| Flash 3 Click | [Click Here](./clicks/flash3) | Flash 4 Click | [Click Here](./clicks/flash4) |
-| Flash 5 Click | [Click Here](./clicks/flash5) | Flash 6 Click | [Click Here](./clicks/flash6) |
-| Flash 7 Click | [Click Here](./clicks/flash7) | Flash 8 Click | [Click Here](./clicks/flash8) |
-| Flash 9 Click | [Click Here](./clicks/flash9) | Flicker Click | [Click Here](./clicks/flicker) |
-| FM Click | [Click Here](./clicks/fm) | Force Click | [Click Here](./clicks/force) |
-| Force 2 Click | [Click Here](./clicks/force2) | Force 3 Click | [Click Here](./clicks/force3) |
-| Force 4 Click | [Click Here](./clicks/force4) | Force 5 Click | [Click Here](./clicks/force5) |
-| Force Cell Click | [Click Here](./clicks/forcecell) | Fram Click | [Click Here](./clicks/fram) |
-| FRAM 2 Click | [Click Here](./clicks/fram2) | FRAM 3 Click | [Click Here](./clicks/fram3) |
-| FRAM 5 Click | [Click Here](./clicks/fram5) | FRAM 6 Click | [Click Here](./clicks/fram6) |
-| FT Click | [Click Here](./clicks/ft) | FTDI Click | [Click Here](./clicks/ftdi) |
-| G2C Click | [Click Here](./clicks/g2c) | G2C 3G Click | [Click Here](./clicks/g2c3g) |
-| GainAMP Click | [Click Here](./clicks/gainamp) | GainAMP 2 Click | [Click Here](./clicks/gainamp2) |
-| GainAMP 3 Click | [Click Here](./clicks/gainamp3) | Gaussmeter Click | [Click Here](./clicks/gaussmeter) |
-| GeoMagnetic Click | [Click Here](./clicks/geomagnetic) | GeoMagnetic 2 Click | [Click Here](./clicks/geomagnetic2) |
-| Gesture Click | [Click Here](./clicks/gesture) | GMR Angle Click | [Click Here](./clicks/gmrangle) |
-| GNSS Click | [Click Here](./clicks/gnss) | GNSS 10 Click | [Click Here](./clicks/gnss10) |
-| GNSS 11 Click | [Click Here](./clicks/gnss11) | GNSS 12 Click | [Click Here](./clicks/gnss12) |
-| GNSS 13 Click | [Click Here](./clicks/gnss13) | GNSS 14 Click | [Click Here](./clicks/gnss14) |
-| GNSS 15 Click | [Click Here](./clicks/gnss15) | GNSS 16 Click | [Click Here](./clicks/gnss16) |
-| GNSS 17 Click | [Click Here](./clicks/gnss17) | GNSS 18 Click | [Click Here](./clicks/gnss18) |
-| GNSS 19 K5-D Click | [Click Here](./clicks/gnss19k5d) | GNSS 19 K5-RTK Click | [Click Here](./clicks/gnss19k5rtk) |
-| GNSS 19 K5-SF Click | [Click Here](./clicks/gnss19k5sf) | GNSS 19 SY-D Click | [Click Here](./clicks/gnss19syd) |
-| GNSS 2 Click | [Click Here](./clicks/gnss2) | GNSS 20 Click | [Click Here](./clicks/gnss20) |
-| GNSS 21 Click | [Click Here](./clicks/gnss21) | GNSS 22 Click | [Click Here](./clicks/gnss22) |
-| GNSS 23 Click | [Click Here](./clicks/gnss23) | GNSS 24 Click | [Click Here](./clicks/gnss24) |
-| GNSS 25 Click | [Click Here](./clicks/gnss25) | GNSS 26 Click | [Click Here](./clicks/gnss26) |
-| GNSS 27 Click | [Click Here](./clicks/gnss27) | GNSS 28 Click | [Click Here](./clicks/gnss28) |
-| GNSS3 Click | [Click Here](./clicks/gnss3) | GNSS4 Click | [Click Here](./clicks/gnss4) |
-| GNSS 5 Click | [Click Here](./clicks/gnss5) | GNSS 6 Click | [Click Here](./clicks/gnss6) |
-| GNSS 7 Click | [Click Here](./clicks/gnss7) | GNSS 8 Click | [Click Here](./clicks/gnss8) |
-| GNSS 9 Click | [Click Here](./clicks/gnss9) | GNSS Antenna Board | [Click Here](./clicks/gnssantenna) |
-| GNSS MAX Click | [Click Here](./clicks/gnssmax) | GNSS MAX 2 Click | [Click Here](./clicks/gnssmax2) |
-| GNSS MAX 3 Click | [Click Here](./clicks/gnssmax3) | GNSS MAX 4 Click | [Click Here](./clicks/gnssmax4) |
-| GNSS RTK Click | [Click Here](./clicks/gnssrtk) | GNSS RTK 2 Click | [Click Here](./clicks/gnssrtk2) |
-| GNSS RTK 3 DA Click | [Click Here](./clicks/gnssrtk3da) | GNSS RTK 3 EA Click | [Click Here](./clicks/gnssrtk3ea) |
-| GNSS RTK 4 Click | [Click Here](./clicks/gnssrtk4) | GNSS RTK 5 Click | [Click Here](./clicks/gnssrtk5) |
-| GNSS ZOE Click | [Click Here](./clicks/gnsszoe) | GPS Click | [Click Here](./clicks/gps) |
-| GPS 3 Click | [Click Here](./clicks/gps3) | GPS 4 Click | [Click Here](./clicks/gps4) |
-| GPS 5 Click | [Click Here](./clicks/gps5) | GPS 6 Click | [Click Here](./clicks/gps6) |
-| Grid-Eye Click | [Click Here](./clicks/grideye) | Grid-EYE 2 Click | [Click Here](./clicks/grideye2) |
-| Grid-EYE 3 Click | [Click Here](./clicks/grideye3) | GSM Click | [Click Here](./clicks/gsm) |
-| GSM 2 Click | [Click Here](./clicks/gsm2) | GSM 3 Click | [Click Here](./clicks/gsm3) |
-| GSM 4 Click | [Click Here](./clicks/gsm4) | GSM 5 Click | [Click Here](./clicks/gsm5) |
-| GSM GNSS Click | [Click Here](./clicks/gsmgnss) | GSM GNSS 2 Click | [Click Here](./clicks/gsmgnss2) |
-| GSM-GPS Click | [Click Here](./clicks/gsmgps) | GSR Click | [Click Here](./clicks/gsr) |
-| Gyro Click | [Click Here](./clicks/gyro) | Gyro 2 Click | [Click Here](./clicks/gyro2) |
-| Gyro 3 Click | [Click Here](./clicks/gyro3) | Gyro 4 Click | [Click Here](./clicks/gyro4) |
-| Gyro 5 Click | [Click Here](./clicks/gyro5) | Gyro 6 Click | [Click Here](./clicks/gyro6) |
-| Gyro 7 Click | [Click Here](./clicks/gyro7) | Gyro 8 Click | [Click Here](./clicks/gyro8) |
-| Gyro 9 Click | [Click Here](./clicks/gyro9) | Hall Current Click | [Click Here](./clicks/hallcurrent) |
-| Hall Current 10 Click | [Click Here](./clicks/hallcurrent10) | Hall Current 11 Click | [Click Here](./clicks/hallcurrent11) |
-| Hall Current 12 Click | [Click Here](./clicks/hallcurrent12) | Hall Current 13 Click | [Click Here](./clicks/hallcurrent13) |
-| Hall Current 14 Click | [Click Here](./clicks/hallcurrent14) | Hall Current 15 Click | [Click Here](./clicks/hallcurrent15) |
-| Hall Current 16 Click | [Click Here](./clicks/hallcurrent16) | Hall Current 17 Click | [Click Here](./clicks/hallcurrent17) |
-| Hall Current 18 Click | [Click Here](./clicks/hallcurrent18) | Hall Current 19 Click | [Click Here](./clicks/hallcurrent19) |
-| Hall Current 2 Click | [Click Here](./clicks/hallcurrent2) | Hall Current 20 Click | [Click Here](./clicks/hallcurrent20) |
-| Hall Current 21 Click | [Click Here](./clicks/hallcurrent21) | Hall Current 22 Click | [Click Here](./clicks/hallcurrent22) |
-| Hall Current 23 Click | [Click Here](./clicks/hallcurrent23) | Hall Current 24 Click | [Click Here](./clicks/hallcurrent24) |
-| Hall Current 25 Click | [Click Here](./clicks/hallcurrent25) | Hall Current 27 Click | [Click Here](./clicks/hallcurrent27) |
-| Hall Current 3 Click | [Click Here](./clicks/hallcurrent3) | Hall Current 4 Click | [Click Here](./clicks/hallcurrent4) |
-| Hall Current 5 Click | [Click Here](./clicks/hallcurrent5) | Hall Current 6 Click | [Click Here](./clicks/hallcurrent6) |
-| Hall Current 7 Click | [Click Here](./clicks/hallcurrent7) | Hall Current 8 120A Click | [Click Here](./clicks/hallcurrent8120a) |
-| Hall Current 8 25A Click | [Click Here](./clicks/hallcurrent825a) | Hall Current 9 Click | [Click Here](./clicks/hallcurrent9) |
-| Hall Switch Click | [Click Here](./clicks/hallswitch) | Hall Switch 2 Click | [Click Here](./clicks/hallswitch2) |
-| Hall Switch 3 Click | [Click Here](./clicks/hallswitch3) | Hall Switch 5 Click | [Click Here](./clicks/hallswitch5) |
-| Hall Switch 6 Click | [Click Here](./clicks/hallswitch6) | Hall Switch 7 Click | [Click Here](./clicks/hallswitch7) |
-| HAPTIC Click | [Click Here](./clicks/haptic) | HAPTIC 2 Click | [Click Here](./clicks/haptic2) |
-| Haptic 3 Click | [Click Here](./clicks/haptic3) | Haptic 4 Click | [Click Here](./clicks/haptic4) |
-| Haptic 5 Click | [Click Here](./clicks/haptic5) | Haptic 6 Click | [Click Here](./clicks/haptic6) |
-| H-Bridge Click | [Click Here](./clicks/hbridge) | H-Bridge 10 Click | [Click Here](./clicks/hbridge10) |
-| H-Bridge 11 Click | [Click Here](./clicks/hbridge11) | H-Bridge 12 Click | [Click Here](./clicks/hbridge12) |
-| H-Bridge 13 Click | [Click Here](./clicks/hbridge13) | H-Bridge 14 Click | [Click Here](./clicks/hbridge14) |
-| H-Bridge 15 Click | [Click Here](./clicks/hbridge15) | H-Bridge 16 Click | [Click Here](./clicks/hbridge16) |
-| H-Bridge 17 Click | [Click Here](./clicks/hbridge17) | H-Bridge 18 Click | [Click Here](./clicks/hbridge18) |
-| H-Bridge 19 Click | [Click Here](./clicks/hbridge19) | H-Bridge 2 Click | [Click Here](./clicks/hbridge2) |
-| H-Bridge 3 Click | [Click Here](./clicks/hbridge3) | H-Bridge 4 Click | [Click Here](./clicks/hbridge4) |
-| H-Bridge 5 Click | [Click Here](./clicks/hbridge5) | H-Bridge 6 Click | [Click Here](./clicks/hbridge6) |
-| H-Bridge 7 Click | [Click Here](./clicks/hbridge7) | H-Bridge 8 Click | [Click Here](./clicks/hbridge8) |
-| H-Bridge 9 Click | [Click Here](./clicks/hbridge9) | H-Bridge Driver Click | [Click Here](./clicks/hbridgedriver) |
-| H-Bridge Driver 2 Click | [Click Here](./clicks/hbridgedriver2) | HDC1000 Click | [Click Here](./clicks/hdc1000) |
-| Headphone AMP Click | [Click Here](./clicks/headphoneamp) | Headphone AMP 2 Click | [Click Here](./clicks/headphoneamp2) |
-| Headphone AMP 3 Click | [Click Here](./clicks/headphoneamp3) | Heart Rate Click | [Click Here](./clicks/heartrate) |
-| Heart Rate 10 Click | [Click Here](./clicks/heartrate10) | Heart Rate 11 Click | [Click Here](./clicks/heartrate11) |
-| Heart Rate 13 Click | [Click Here](./clicks/heartrate13) | Heart Rate 14 Click | [Click Here](./clicks/heartrate14) |
-| Heart Rate 2 Click | [Click Here](./clicks/heartrate2) | Heart rate 3 Click | [Click Here](./clicks/heartrate3) |
-| Heart rate 4 Click | [Click Here](./clicks/heartrate4) | Heart Rate 5 Click | [Click Here](./clicks/heartrate5) |
-| Heart rate 6 Click | [Click Here](./clicks/heartrate6) | Heart Rate 7 Click | [Click Here](./clicks/heartrate7) |
-| Heart Rate 8 Click | [Click Here](./clicks/heartrate8) | Heart Rate 9 Click | [Click Here](./clicks/heartrate9) |
-| Heater Click | [Click Here](./clicks/heater) | HOD CAP Click | [Click Here](./clicks/hodcap) |
-| HOD CAP 2 Click | [Click Here](./clicks/hodcap2) | HTU21D Click | [Click Here](./clicks/htu21d) |
-| Humidity Click | [Click Here](./clicks/humidity) | HVAC Click | [Click Here](./clicks/hvac) |
-| HVAC 2 Click | [Click Here](./clicks/hvac2) | HW Monitor Click | [Click Here](./clicks/hwmonitor) |
-| HW Monitor 2 Click | [Click Here](./clicks/hwmonitor2) | HW Monitor 3 Click | [Click Here](./clicks/hwmonitor3) |
-| Hydrogen Click | [Click Here](./clicks/hydrogen) | Hydrogen 2 Click | [Click Here](./clicks/hydrogen2) |
-| Hydro Probe Click | [Click Here](./clicks/hydroprobe) | Hz to V Click | [Click Here](./clicks/hztov) |
-| HZ to V 2 Click | [Click Here](./clicks/hztov2) | I2C 1-Wire Click | [Click Here](./clicks/i2c1wire) |
-| I2C 1-Wire 2  Click | [Click Here](./clicks/i2c1wire2) | I2C Extend Click | [Click Here](./clicks/i2cextend) |
-| I2C Extend 2 Click | [Click Here](./clicks/i2cextend2) | I2C isolator Click | [Click Here](./clicks/i2cisolator) |
-| I2C Isolator 2 Click | [Click Here](./clicks/i2cisolator2) | I2C Isolator 3 Click | [Click Here](./clicks/i2cisolator3) |
-| I2C Isolator 4 Click | [Click Here](./clicks/i2cisolator4) | I2C Isolator 5 Click | [Click Here](./clicks/i2cisolator5) |
-| I2C Isolator 6 Click | [Click Here](./clicks/i2cisolator6) | I2C Isolator 7 Click | [Click Here](./clicks/i2cisolator7) |
-| I2C MUX Click | [Click Here](./clicks/i2cmux) | I2C MUX 2 Click | [Click Here](./clicks/i2cmux2) |
-| I2C MUX 3 Click | [Click Here](./clicks/i2cmux3) | I2C MUX 4 Click | [Click Here](./clicks/i2cmux4) |
-| I2C MUX 5 Click | [Click Here](./clicks/i2cmux5) | I2C MUX 6 Click | [Click Here](./clicks/i2cmux6) |
-| I2C MUX 7 Click | [Click Here](./clicks/i2cmux7) | I2C MUX 8 Click | [Click Here](./clicks/i2cmux8) |
-| I2C MUX 9 Click | [Click Here](./clicks/i2cmux9) | I2C Repeater Click | [Click Here](./clicks/i2crepeater) |
-| I2C Scanner | [Click Here](./clicks/i2cscanner) | I2C to CAN Click | [Click Here](./clicks/i2ctocan) |
-| I2C to SPI Click | [Click Here](./clicks/i2ctospi) | iButton Click | [Click Here](./clicks/ibutton) |
-| Illuminance Click | [Click Here](./clicks/illuminance) | Inclinometer Click | [Click Here](./clicks/inclinometer) |
-| Inclinometer 2 Click | [Click Here](./clicks/inclinometer2) | Inclinometer 3 Click | [Click Here](./clicks/inclinometer3) |
-| Inclinometer 4 Click | [Click Here](./clicks/inclinometer4) | Index Counter Click | [Click Here](./clicks/indexcounter) |
-| IoT ExpressLink Click | [Click Here](./clicks/iotexpresslink) | IoT ExpressLink 2 Click | [Click Here](./clicks/iotexpresslink2) |
-| IoT ExpressLink 3 Click | [Click Here](./clicks/iotexpresslink3) | IPD 2 Click | [Click Here](./clicks/ipd2) |
-| IPD 2015 Click | [Click Here](./clicks/ipd2015) | IPD 2017 Click | [Click Here](./clicks/ipd2017) |
-| IPS Display Click | [Click Here](./clicks/ipsdisplay) | IPS Display 2 Click | [Click Here](./clicks/ipsdisplay2) |
-| IPS Display 3 Click | [Click Here](./clicks/ipsdisplay3) | iqRF Click | [Click Here](./clicks/iqrf) |
-| iqRF 2 Click | [Click Here](./clicks/iqrf2) | IR Click | [Click Here](./clicks/ir) |
-| IR 2 Click | [Click Here](./clicks/ir2) | IR Beacon Click | [Click Here](./clicks/irbeacon) |
-| IrDA 2 Click | [Click Here](./clicks/irda2) | IrDA 3 Click | [Click Here](./clicks/irda3) |
-| IrDA 4 Click | [Click Here](./clicks/irda4) | IR distance Click | [Click Here](./clicks/irdistance) |
-| Ir Eclipse Click | [Click Here](./clicks/ireclipse) | IR Eclipse 2 Click | [Click Here](./clicks/ireclipse2) |
-| IR Gesture Click | [Click Here](./clicks/irgesture) | IR Gesture 2 Click | [Click Here](./clicks/irgesture2) |
-| IR Gesture 3 Click | [Click Here](./clicks/irgesture3) | IR Grid Click | [Click Here](./clicks/irgrid) |
-| IR Grid 2 Click | [Click Here](./clicks/irgrid2) | IR Grid 3 Click | [Click Here](./clicks/irgrid3) |
-| IR Grid 4 Click | [Click Here](./clicks/irgrid4) | IR Grid 5 Click | [Click Here](./clicks/irgrid5) |
-| IRNSS Click | [Click Here](./clicks/irnss) | IR reflect Click | [Click Here](./clicks/irreflect) |
-| IR SENSE Click | [Click Here](./clicks/irsense) | IR Sense 2 Click | [Click Here](./clicks/irsense2) |
-| IR Sense 3 Click | [Click Here](./clicks/irsense3) | IR Sense 4 Click | [Click Here](./clicks/irsense4) |
-| IR Sense 5 Click | [Click Here](./clicks/irsense5) | IR Sense 6 Click | [Click Here](./clicks/irsense6) |
-| IR Sense 7 Click | [Click Here](./clicks/irsense7) | IrThermo 2 Click | [Click Here](./clicks/irthermo2) |
-| IrThermo 3 Click | [Click Here](./clicks/irthermo3) | IrThermo 3V3 Click | [Click Here](./clicks/irthermo3v3) |
-| IR Thermo 4 Click | [Click Here](./clicks/irthermo4) | IrThermo 5V Click | [Click Here](./clicks/irthermo5v) |
-| ISM Click | [Click Here](./clicks/ism) | ISM 3 Click | [Click Here](./clicks/ism3) |
-| ISM 5 Click | [Click Here](./clicks/ism5) | ISM 7 Click | [Click Here](./clicks/ism7) |
-| ISM 8 Click | [Click Here](./clicks/ism8) | ISM 9 Click | [Click Here](./clicks/ism9) |
-| ISM RX Click | [Click Here](./clicks/ismrx) | ISM RX 2 Click | [Click Here](./clicks/ismrx2) |
-| ISM RX 3 Click | [Click Here](./clicks/ismrx3) | ISM TX Click | [Click Here](./clicks/ismtx) |
-| ISO 9141 Click | [Click Here](./clicks/iso9141) | ISO ADC Click | [Click Here](./clicks/isoadc) |
-| ISO ADC 2 Click | [Click Here](./clicks/isoadc2) | ISO ADC 3 Click | [Click Here](./clicks/isoadc3) |
-| ISO ADC 5 Click | [Click Here](./clicks/isoadc5) | ISO ADC 6 Click | [Click Here](./clicks/isoadc6) |
-| ISO ADC 7 Click | [Click Here](./clicks/isoadc7) | Joystick Click | [Click Here](./clicks/joystick) |
-| Joystick 2 Click | [Click Here](./clicks/joystick2) | Joystick 3 Click | [Click Here](./clicks/joystick3) |
-| Joystick 4 Click | [Click Here](./clicks/joystick4) | Keylock Click | [Click Here](./clicks/keylock) |
-| Key Lock 2 Click | [Click Here](./clicks/keylock2) | Knob Click | [Click Here](./clicks/knob) |
-| LBAND RTK Click | [Click Here](./clicks/lbandrtk) | LCD mini Click | [Click Here](./clicks/lcdmini) |
-| LCD Mono Click | [Click Here](./clicks/lcdmono) | LDC Click | [Click Here](./clicks/ldc) |
-| LDC 1000 Click | [Click Here](./clicks/ldc1000) | LDC 1101 Click | [Click Here](./clicks/ldc1101) |
-| LDC 2 Click | [Click Here](./clicks/ldc2) | LDC Touch Click | [Click Here](./clicks/ldctouch) |
-| LDO Click | [Click Here](./clicks/ldo) | LED DRIVER Click | [Click Here](./clicks/leddriver) |
-| LED Driver 10 Click | [Click Here](./clicks/leddriver10) | LED Driver 11 Click | [Click Here](./clicks/leddriver11) |
-| LED Driver 12 Click | [Click Here](./clicks/leddriver12) | LED Driver 13 Click | [Click Here](./clicks/leddriver13) |
-| LED Driver 14 Click | [Click Here](./clicks/leddriver14) | LED Driver 15 Click | [Click Here](./clicks/leddriver15) |
-| LED Driver 16 Click | [Click Here](./clicks/leddriver16) | LED Driver 17 Click | [Click Here](./clicks/leddriver17) |
-| LED Driver 18 Click | [Click Here](./clicks/leddriver18) | LED Driver 19 Click | [Click Here](./clicks/leddriver19) |
-| LED Driver 2 Click | [Click Here](./clicks/leddriver2) | LED Driver 23 Click | [Click Here](./clicks/leddriver23) |
-| LED Driver 3 Click | [Click Here](./clicks/leddriver3) | LED Driver 4 Click | [Click Here](./clicks/leddriver4) |
-| Led Driver 5 Click | [Click Here](./clicks/leddriver5) | LED driver 6 Click | [Click Here](./clicks/leddriver6) |
-| LED Driver 7 Click | [Click Here](./clicks/leddriver7) | LED Driver 8 Click | [Click Here](./clicks/leddriver8) |
-| LED Driver 9 Click | [Click Here](./clicks/leddriver9) | LED Flash Click | [Click Here](./clicks/ledflash) |
-| Led Flash 2 Click | [Click Here](./clicks/ledflash2) | LED Flash 3 Click | [Click Here](./clicks/ledflash3) |
-| LED Flash 4 Click | [Click Here](./clicks/ledflash4) | LED Ring 2 Click | [Click Here](./clicks/ledring2) |
-| Led ring R Click | [Click Here](./clicks/ledringr) | LEM Click | [Click Here](./clicks/lem) |
-| Life Metrics Click | [Click Here](./clicks/lifemetrics) | Light Click | [Click Here](./clicks/light) |
-| Light 2 Click | [Click Here](./clicks/light2) | Light 3 Click | [Click Here](./clicks/light3) |
-| Light 4 Click | [Click Here](./clicks/light4) | Light 5 Click | [Click Here](./clicks/light5) |
-| Light 6 Click | [Click Here](./clicks/light6) | LightHz Click | [Click Here](./clicks/lighthz) |
-| Light mix-sens Click | [Click Here](./clicks/lightmixsens) | LightRanger Click | [Click Here](./clicks/lightranger) |
-| LightRanger 10 Click | [Click Here](./clicks/lightranger10) | LightRanger 11 Click | [Click Here](./clicks/lightranger11) |
-| LightRanger 12 Click | [Click Here](./clicks/lightranger12) | LightRanger 13 Click | [Click Here](./clicks/lightranger13) |
-| LightRanger 14 Click | [Click Here](./clicks/lightranger14) | LightRanger 2 Click | [Click Here](./clicks/lightranger2) |
-| LightRanger 3 Click | [Click Here](./clicks/lightranger3) | LightRanger 4 Click | [Click Here](./clicks/lightranger4) |
-| LightRanger 5 Click | [Click Here](./clicks/lightranger5) | LightRanger 7 Click | [Click Here](./clicks/lightranger7) |
-| LightRanger 8 Click | [Click Here](./clicks/lightranger8) | LightRanger 9 Click | [Click Here](./clicks/lightranger9) |
-| Light Temp Click | [Click Here](./clicks/lighttemp) | LIN Click | [Click Here](./clicks/lin) |
-| Line Follower Click | [Click Here](./clicks/linefollower) | Line Follower 2 Click | [Click Here](./clicks/linefollower2) |
-| LIN HALL Click | [Click Here](./clicks/linhall) | LIN Hall 2 Click | [Click Here](./clicks/linhall2) |
-| LLC I2C Click | [Click Here](./clicks/llci2c) | LLC SPI Click | [Click Here](./clicks/llcspi) |
-| L meter Click | [Click Here](./clicks/lmeter) | Load cell Click | [Click Here](./clicks/loadcell) |
-| Load Cell 2 Click | [Click Here](./clicks/loadcell2) | Load Cell 3 Click | [Click Here](./clicks/loadcell3) |
-| Load Cell 4 Click | [Click Here](./clicks/loadcell4) | Load Cell 5 Click | [Click Here](./clicks/loadcell5) |
-| Load Cell 6 Click | [Click Here](./clicks/loadcell6) | Load Cell 7 Click | [Click Here](./clicks/loadcell7) |
-| Load Cell 8 Click | [Click Here](./clicks/loadcell8) | LPG Click | [Click Here](./clicks/lpg) |
-| LPS22HB Click | [Click Here](./clicks/lps22hb) | LP WiFi Click | [Click Here](./clicks/lpwifi) |
-| LR Click | [Click Here](./clicks/lr) | LR 10 Click | [Click Here](./clicks/lr10) |
-| LR 11 868MHz Click | [Click Here](./clicks/lr11868mhz) | LR 11 915MHz Click | [Click Here](./clicks/lr11915mhz) |
-| LR 12 Click | [Click Here](./clicks/lr12) | LR 14 Click | [Click Here](./clicks/lr14) |
-| LR 15 Click | [Click Here](./clicks/lr15) | LR 16 Click | [Click Here](./clicks/lr16) |
-| LR 2 Click | [Click Here](./clicks/lr2) | LR 3 Click | [Click Here](./clicks/lr3) |
-| LR 4 Click | [Click Here](./clicks/lr4) | LR 5 Click | [Click Here](./clicks/lr5) |
-| LR 6 Click | [Click Here](./clicks/lr6) | LR 9 Click | [Click Here](./clicks/lr9) |
-| LR IoT Click | [Click Here](./clicks/lriot) | LSM303AGR Click | [Click Here](./clicks/lsm303agr) |
-| LSM6DSL Click | [Click Here](./clicks/lsm6dsl) | LTE Cat.1 10 Click | [Click Here](./clicks/ltecat110) |
-| LTE Cat.1 2 Click | [Click Here](./clicks/ltecat12) | LTE Cat.1 3 AUX Click | [Click Here](./clicks/ltecat13aux) |
-| LTE Cat.1 3 EX Click | [Click Here](./clicks/ltecat13ex) | LTE Cat.1 3 NAX Click | [Click Here](./clicks/ltecat13nax) |
-| LTE Cat.1 5 Click | [Click Here](./clicks/ltecat15) | LTE Cat.1 5 EU Click | [Click Here](./clicks/ltecat15eu) |
-| LTE Cat.1 5 NA Click | [Click Here](./clicks/ltecat15na) | LTE Cat.1 6 Click | [Click Here](./clicks/ltecat16) |
-| LTE Cat.1 7 Click | [Click Here](./clicks/ltecat17) | LTE Cat.1 8 Click | [Click Here](./clicks/ltecat18) |
-| LTE Cat.1-EU Click | [Click Here](./clicks/ltecat1eu) | LTE Cat.1-US Click | [Click Here](./clicks/ltecat1us) |
-| LTE Cat.4 Click | [Click Here](./clicks/ltecat4) | LTE Cat.4 3 Click | [Click Here](./clicks/ltecat43) |
-| LTE IoT Click | [Click Here](./clicks/lteiot) | LTE IoT 10 Click | [Click Here](./clicks/lteiot10) |
-| LTE IoT 11 Click | [Click Here](./clicks/lteiot11) | LTE IoT 12 Click | [Click Here](./clicks/lteiot12) |
-| LTE IoT 13 Click | [Click Here](./clicks/lteiot13) | LTE IoT 14 Click | [Click Here](./clicks/lteiot14) |
-| LTE IoT 15 Click | [Click Here](./clicks/lteiot15) | LTE IoT 16 Click | [Click Here](./clicks/lteiot16) |
-| LTE IoT 17 Click | [Click Here](./clicks/lteiot17) | LTE IoT 19 Click | [Click Here](./clicks/lteiot19) |
-| LTE IoT 2 Click | [Click Here](./clicks/lteiot2) | LTE IoT 23 Click | [Click Here](./clicks/lteiot23) |
-| LTE IoT 24 Click | [Click Here](./clicks/lteiot24) | LTE IoT 3 Click | [Click Here](./clicks/lteiot3) |
-| LTE IoT 4 Click | [Click Here](./clicks/lteiot4) | LTE IoT 5 Click | [Click Here](./clicks/lteiot5) |
-| LTE IoT 6 Click | [Click Here](./clicks/lteiot6) | LTE IoT 7 Click | [Click Here](./clicks/lteiot7) |
-| LTE IoT 8 Click | [Click Here](./clicks/lteiot8) | LTE IoT 9 Click | [Click Here](./clicks/lteiot9) |
-| LYRA 24P Click | [Click Here](./clicks/lyra24p) | MAC Address Click | [Click Here](./clicks/macaddress) |
-| MagAccel Click | [Click Here](./clicks/magaccel) | Magic RFID Click | [Click Here](./clicks/magicrfid) |
-| Magnetic linear Click | [Click Here](./clicks/magneticlinear) | Magnetic Rotary Click | [Click Here](./clicks/magneticrotary) |
-| Magnetic Rotary 2 Click | [Click Here](./clicks/magneticrotary2) | Magnetic Rotary 3 Click | [Click Here](./clicks/magneticrotary3) |
-| Magnetic Rotary 4 Click | [Click Here](./clicks/magneticrotary4) | Magnetic Rotary 5 Click | [Click Here](./clicks/magneticrotary5) |
-| Magnetic Rotary 6 Click | [Click Here](./clicks/magneticrotary6) | MAGNETO Click | [Click Here](./clicks/magneto) |
-| Magneto 10 Click | [Click Here](./clicks/magneto10) | Magneto 11 Click | [Click Here](./clicks/magneto11) |
-| Magneto 12 Click | [Click Here](./clicks/magneto12) | Magneto 13 Click | [Click Here](./clicks/magneto13) |
-| Magneto 14 Click | [Click Here](./clicks/magneto14) | Magneto 2 Click | [Click Here](./clicks/magneto2) |
-| MAGNETO 4 Click | [Click Here](./clicks/magneto4) | Magneto 5 Click | [Click Here](./clicks/magneto5) |
-| Magneto 6 Click | [Click Here](./clicks/magneto6) | Magneto 7 Click | [Click Here](./clicks/magneto7) |
-| Magneto 8 Click | [Click Here](./clicks/magneto8) | Magneto 9 Click | [Click Here](./clicks/magneto9) |
-| Manometer Click | [Click Here](./clicks/manometer) | Manometer 2 Click | [Click Here](./clicks/manometer2) |
-| Matrix G Click | [Click Here](./clicks/matrixg) | Matrix R Click | [Click Here](./clicks/matrixr) |
-| Matrix RGB Click | [Click Here](./clicks/matrixrgb) | M-Bus Master Click | [Click Here](./clicks/mbusmaster) |
-| M-BUS RF 2  Click | [Click Here](./clicks/mbusrf2) | M-BUS RF 3 Click | [Click Here](./clicks/mbusrf3) |
-| M-BUS RF 4 Click | [Click Here](./clicks/mbusrf4) | M-BUS RF 5 Click | [Click Here](./clicks/mbusrf5) |
-| M-Bus Slave Click | [Click Here](./clicks/mbusslave) | MCP16331 Click | [Click Here](./clicks/mcp16331) |
-| MCP16331 INV Click | [Click Here](./clicks/mcp16331inv) | MCP1664 Click | [Click Here](./clicks/mcp1664) |
-| MCP2003B Click | [Click Here](./clicks/mcp2003b) | MCP2517FD Click | [Click Here](./clicks/mcp2517fd) |
-| MCP251863 Click | [Click Here](./clicks/mcp251863) | MCP2518FD Click | [Click Here](./clicks/mcp2518fd) |
-| MCP2542 Click | [Click Here](./clicks/mcp2542) | MCP73213 Click | [Click Here](./clicks/mcp73213) |
-| MCP73871 Click | [Click Here](./clicks/mcp73871) | mCurrent Sens Click | [Click Here](./clicks/mcurrentsens) |
-| MDBT42Q Click | [Click Here](./clicks/mdbt42q) | Methane Click | [Click Here](./clicks/methane) |
-| Mic Click | [Click Here](./clicks/mic) | MIC 2 Click | [Click Here](./clicks/mic2) |
-| MIC23099 Click | [Click Here](./clicks/mic23099) | MIC24045 Click | [Click Here](./clicks/mic24045) |
-| MIC24055 Click | [Click Here](./clicks/mic24055) | MIC 3 Click | [Click Here](./clicks/mic3) |
-| MIC33153 Click | [Click Here](./clicks/mic33153) | MICRF RX Click | [Click Here](./clicks/micrfrx) |
-| MICRF RX 2 Click | [Click Here](./clicks/micrfrx2) | MICRF TX Click | [Click Here](./clicks/micrftx) |
-| Micro Pump Click | [Click Here](./clicks/micropump) | microSD Click | [Click Here](./clicks/microsd) |
-| Microwave Click | [Click Here](./clicks/microwave) | Microwave 2 Click | [Click Here](./clicks/microwave2) |
-| Microwave 4 Click | [Click Here](./clicks/microwave4) | Microwave 5 Click | [Click Here](./clicks/microwave5) |
-| Microwave 6 Click | [Click Here](./clicks/microwave6) | MiWi Click | [Click Here](./clicks/miwi) |
-| MiWi 2 Click | [Click Here](./clicks/miwi2) | ML Vibro Sens Click | [Click Here](./clicks/mlvibrosens) |
-| Moisture Click | [Click Here](./clicks/moisture) | Monarch Adapter Click | [Click Here](./clicks/monarchadapter) |
-| Mosaic Click | [Click Here](./clicks/mosaic) | Mosaic 2 Click | [Click Here](./clicks/mosaic2) |
-| MOTION Click | [Click Here](./clicks/motion) | Motion 2 Click | [Click Here](./clicks/motion2) |
-| Motion 3 Click | [Click Here](./clicks/motion3) | Motion 4 Click | [Click Here](./clicks/motion4) |
-| MP3 Click | [Click Here](./clicks/mp3) | MP3 2 Click | [Click Here](./clicks/mp32) |
-| MPU 9DOF Click | [Click Here](./clicks/mpu9dof) | MPU IMU Click | [Click Here](./clicks/mpuimu) |
-| MRAM Click | [Click Here](./clicks/mram) | MRAM 2 Click | [Click Here](./clicks/mram2) |
-| MRAM 3 Click | [Click Here](./clicks/mram3) | MRAM 4 Click | [Click Here](./clicks/mram4) |
-| MRAM 5 Click | [Click Here](./clicks/mram5) | MR Angle Click | [Click Here](./clicks/mrangle) |
-| Multimeter Click | [Click Here](./clicks/multimeter) | Multi Stepper TB62261 Click | [Click Here](./clicks/multisteppertb62261) |
-| Multi Stepper TB62262 Click | [Click Here](./clicks/multisteppertb62262) | Multi Stepper TB62269 Click | [Click Here](./clicks/multisteppertb62269) |
-| Multi Stepper TB67S101 Click | [Click Here](./clicks/multisteppertb67s101) | Multi Stepper TB67S102 Click | [Click Here](./clicks/multisteppertb67s102) |
-| Multi Stepper TB67S109 Click | [Click Here](./clicks/multisteppertb67s109) | Multi Stepper TB67S209 Click | [Click Here](./clicks/multisteppertb67s209) |
-| Multi Stepper TB67S261 Click | [Click Here](./clicks/multisteppertb67s261) | Multi Stepper TB67S269 Click | [Click Here](./clicks/multisteppertb67s269) |
-| MUX Click | [Click Here](./clicks/mux) | MUX 10 Click | [Click Here](./clicks/mux10) |
-| MUX 2 Click | [Click Here](./clicks/mux2) | MUX 3 Click | [Click Here](./clicks/mux3) |
-| MUX 4 Click | [Click Here](./clicks/mux4) | MUX 5 Click | [Click Here](./clicks/mux5) |
-| MUX 9 Click | [Click Here](./clicks/mux9) | NanoBeacon Click | [Click Here](./clicks/nanobeacon) |
-| Nano GPS Click | [Click Here](./clicks/nanogps) | Nano GPS 2 Click | [Click Here](./clicks/nanogps2) |
-| Nano GPS 3 Click | [Click Here](./clicks/nanogps3) | Nano LR Click | [Click Here](./clicks/nanolr) |
-| Nano Power Click | [Click Here](./clicks/nanopower) | Nano Power 2 Click | [Click Here](./clicks/nanopower2) |
-| Nano Power 3 Click | [Click Here](./clicks/nanopower3) | NB IoT Click | [Click Here](./clicks/nbiot) |
-| NB IoT 2 Click | [Click Here](./clicks/nbiot2) | NB IoT 4 Click | [Click Here](./clicks/nbiot4) |
-| NB IoT 5 Click | [Click Here](./clicks/nbiot5) | NB IoT 6 Click | [Click Here](./clicks/nbiot6) |
-| NB IoT 7 Click | [Click Here](./clicks/nbiot7) | NDIR CO2 Click | [Click Here](./clicks/ndirco2) |
-| NeoMesh 2 Click | [Click Here](./clicks/neomesh2) | NeoMesh 868MHz Click | [Click Here](./clicks/neomesh868mhz) |
-| NeoMesh 915MHz Click | [Click Here](./clicks/neomesh915mhz) | NFC Click | [Click Here](./clicks/nfc) |
-| NFC 2 Click | [Click Here](./clicks/nfc2) | NFC 3 Click | [Click Here](./clicks/nfc3) |
-| NFC 4 Click | [Click Here](./clicks/nfc4) | NFC 5 Click | [Click Here](./clicks/nfc5) |
-| NFC 6 Click | [Click Here](./clicks/nfc6) | NFC 7 I2C Click | [Click Here](./clicks/nfc7i2c) |
-| NFC 7 SPI Click | [Click Here](./clicks/nfc7spi) | NFC 9 Click | [Click Here](./clicks/nfc9) |
-| NFC Extend Click | [Click Here](./clicks/nfcextend) | NFC Tag Click | [Click Here](./clicks/nfctag) |
-| NFC Tag 2 Click | [Click Here](./clicks/nfctag2) | NFC Tag 4 Click | [Click Here](./clicks/nfctag4) |
-| NFC Tag 5 Click | [Click Here](./clicks/nfctag5) | NINA-B222 Click | [Click Here](./clicks/ninab222) |
-| NINA-B416 Click | [Click Here](./clicks/ninab416) | NINA-W152 Click | [Click Here](./clicks/ninaw152) |
-| Nixie Power IN-12B Click | [Click Here](./clicks/nixiepowerin12b) | NO2 Click | [Click Here](./clicks/no2) |
-| NO2 2 Click | [Click Here](./clicks/no22) | Noise Click | [Click Here](./clicks/noise) |
-| NORA-B266 Click | [Click Here](./clicks/norab266) | N-PLC Click | [Click Here](./clicks/nplc) |
-| nRF C Click | [Click Here](./clicks/nrfc) | nRF S Click | [Click Here](./clicks/nrfs) |
-| nRF T Click | [Click Here](./clicks/nrft) | NTAG 5 Link Click | [Click Here](./clicks/ntag5link) |
-| nvSRAM Click | [Click Here](./clicks/nvsram) | nvSRAM 2 Click | [Click Here](./clicks/nvsram2) |
-| nvSRAM 3 Click | [Click Here](./clicks/nvsram3) | nvSRAM 4 Click | [Click Here](./clicks/nvsram4) |
-| OBDII Click | [Click Here](./clicks/obdii) | OLED B Click | [Click Here](./clicks/oledb) |
-| OLED C Click | [Click Here](./clicks/oledc) | OLED Switch Click | [Click Here](./clicks/oledswitch) |
-| OLED W Click | [Click Here](./clicks/oledw) | OLED W 2 Click | [Click Here](./clicks/oledw2) |
-| One Shot Click | [Click Here](./clicks/oneshot) | OOK RX Click | [Click Here](./clicks/ookrx) |
-| OOK TX Click | [Click Here](./clicks/ooktx) | OPTO Click | [Click Here](./clicks/opto) |
-| Opto 2 Click | [Click Here](./clicks/opto2) | Opto 3 Click | [Click Here](./clicks/opto3) |
-| OPTO 4 Click | [Click Here](./clicks/opto4) | Opto 5 Click | [Click Here](./clicks/opto5) |
-| Opto 7 Click | [Click Here](./clicks/opto7) | Opto 8 Click | [Click Here](./clicks/opto8) |
-| Opto Encoder Click | [Click Here](./clicks/optoencoder) | Opto Encoder 2 Click | [Click Here](./clicks/optoencoder2) |
-| Opto Encoder 3 Click | [Click Here](./clicks/optoencoder3) | Opto Encoder 4 Click | [Click Here](./clicks/optoencoder4) |
-| Opto Encoder 5 Click | [Click Here](./clicks/optoencoder5) | Opto Encoder 6 Click | [Click Here](./clicks/optoencoder6) |
-| Opto Encoder 7 Click | [Click Here](./clicks/optoencoder7) | OSD Click | [Click Here](./clicks/osd) |
-| Oximeter Click | [Click Here](./clicks/oximeter) | Oximeter2 Click | [Click Here](./clicks/oximeter2) |
-| Oximeter 3 Click | [Click Here](./clicks/oximeter3) | Oximeter 5 Click | [Click Here](./clicks/oximeter5) |
-| Ozone 2 Click | [Click Here](./clicks/ozone2) | Ozone 3 Click | [Click Here](./clicks/ozone3) |
-| PAC1711 Click | [Click Here](./clicks/pac1711) | PAC1720 Click | [Click Here](./clicks/pac1720) |
-| PAC1811 Click | [Click Here](./clicks/pac1811) | PAC1921 Click | [Click Here](./clicks/pac1921) |
-| Pac1934 Click | [Click Here](./clicks/pac1934) | PAC1944 Click | [Click Here](./clicks/pac1944) |
-| PAC1954 Click | [Click Here](./clicks/pac1954) | PCR Click | [Click Here](./clicks/pcr) |
-| Pedometer Click | [Click Here](./clicks/pedometer) | Pedometer 3 Click | [Click Here](./clicks/pedometer3) |
-| Peltier Click | [Click Here](./clicks/peltier) | pH Click | [Click Here](./clicks/ph) |
-| pH 2 Click | [Click Here](./clicks/ph2) | PHT Click | [Click Here](./clicks/pht) |
-| Piezo Accel Click | [Click Here](./clicks/piezoaccel) | Piezo Accel 2 25g Click | [Click Here](./clicks/piezoaccel225g) |
-| Piezo Accel 2 50g Click | [Click Here](./clicks/piezoaccel250g) | Piezo Driver Click | [Click Here](./clicks/piezodriver) |
-| PIR Click | [Click Here](./clicks/pir) | PIR 2 Click | [Click Here](./clicks/pir2) |
-| PIR 3 Click | [Click Here](./clicks/pir3) | PIR 4 Click | [Click Here](./clicks/pir4) |
-| Pixi Click | [Click Here](./clicks/pixi) | PLL Click | [Click Here](./clicks/pll) |
-| Plug n Trust Click | [Click Here](./clicks/plugntrust) | PMIC Click | [Click Here](./clicks/pmic) |
-| PMIC 2 Click | [Click Here](./clicks/pmic2) | PMIC 3 Click | [Click Here](./clicks/pmic3) |
-| PMIC 4 Click | [Click Here](./clicks/pmic4) | PoE Source Click | [Click Here](./clicks/poesource) |
-| Pollution Click | [Click Here](./clicks/pollution) | POT Click | [Click Here](./clicks/pot) |
-| POT 2 Click | [Click Here](./clicks/pot2) | Pot 3 Click | [Click Here](./clicks/pot3) |
-| POT 4 Click | [Click Here](./clicks/pot4) | POT 5 Click | [Click Here](./clicks/pot5) |
-| POT 6 Click | [Click Here](./clicks/pot6) | PowerBank Click | [Click Here](./clicks/powerbank) |
-| PowerBank 2 Click | [Click Here](./clicks/powerbank2) | Power Monitor Click | [Click Here](./clicks/powermonitor) |
-| Power Monitor 2 Click | [Click Here](./clicks/powermonitor2) | Power MUX Click | [Click Here](./clicks/powermux) |
-| Power MUX 2 Click | [Click Here](./clicks/powermux2) | Power MUX 3 Click | [Click Here](./clicks/powermux3) |
-| Power Reset Click | [Click Here](./clicks/powerreset) | Power Step Click | [Click Here](./clicks/powerstep) |
-| Power Step 2 Click | [Click Here](./clicks/powerstep2) | Presence Click | [Click Here](./clicks/presence) |
-| PRESS Click | [Click Here](./clicks/press) | Pressure Click | [Click Here](./clicks/pressure) |
-| Pressure 10 Click | [Click Here](./clicks/pressure10) | Pressure 11 Click | [Click Here](./clicks/pressure11) |
-| Pressure 12 Click | [Click Here](./clicks/pressure12) | Pressure 13 Click | [Click Here](./clicks/pressure13) |
-| Pressure 14 Click | [Click Here](./clicks/pressure14) | Pressure 15 Click | [Click Here](./clicks/pressure15) |
-| Pressure 16 Click | [Click Here](./clicks/pressure16) | Pressure 17 Click | [Click Here](./clicks/pressure17) |
-| Pressure 18 Click | [Click Here](./clicks/pressure18) | Pressure 19 Click | [Click Here](./clicks/pressure19) |
-| Pressure 2 Click | [Click Here](./clicks/pressure2) | Pressure 20 Click | [Click Here](./clicks/pressure20) |
-| Pressure 21 Click | [Click Here](./clicks/pressure21) | Pressure 22 Click | [Click Here](./clicks/pressure22) |
-| Pressure 23 07BA Click | [Click Here](./clicks/pressure2307ba) | Pressure 23 30BA Click | [Click Here](./clicks/pressure2330ba) |
-| Pressure 24 Click | [Click Here](./clicks/pressure24) | Pressure 25 Click | [Click Here](./clicks/pressure25) |
-| Pressure 26 Click | [Click Here](./clicks/pressure26) | Pressure 27 Click | [Click Here](./clicks/pressure27) |
-| Pressure 28 Click | [Click Here](./clicks/pressure28) | Pressure 3 Click | [Click Here](./clicks/pressure3) |
-| Pressure 4 Click | [Click Here](./clicks/pressure4) | Pressure 5 Click | [Click Here](./clicks/pressure5) |
-| Pressure 6 Click | [Click Here](./clicks/pressure6) | Pressure 7 Click | [Click Here](./clicks/pressure7) |
-| Pressure 8 Click | [Click Here](./clicks/pressure8) | Pressure 9 Click | [Click Here](./clicks/pressure9) |
-| Printer Click | [Click Here](./clicks/printer) | PROFET 10A Click | [Click Here](./clicks/profet10a) |
-| PROFET 15A Click | [Click Here](./clicks/profet15a) | PROFET 2 3A Click | [Click Here](./clicks/profet23a) |
-| PROFET 2 7A Click | [Click Here](./clicks/profet27a) | Proteus-e Click | [Click Here](./clicks/proteuse) |
-| Proteus-II Click | [Click Here](./clicks/proteusii) | Proteus-III Click | [Click Here](./clicks/proteusiii) |
-| PROTO Click | [Click Here](./clicks/proto) | ProxFusion Click | [Click Here](./clicks/proxfusion) |
-| ProxFusion 2 Click | [Click Here](./clicks/proxfusion2) | ProxFusion 3 Click | [Click Here](./clicks/proxfusion3) |
-| Proximity Click | [Click Here](./clicks/proximity) | Proximity 10 Click | [Click Here](./clicks/proximity10) |
-| Proximity 11 Click | [Click Here](./clicks/proximity11) | Proximity 12 Click | [Click Here](./clicks/proximity12) |
-| Proximity 13 Click | [Click Here](./clicks/proximity13) | Proximity 14 Click | [Click Here](./clicks/proximity14) |
-| Proximity 15 Click | [Click Here](./clicks/proximity15) | Proximity 16 Click | [Click Here](./clicks/proximity16) |
-| Proximity 17 Click | [Click Here](./clicks/proximity17) | Proximity 18 Click | [Click Here](./clicks/proximity18) |
-| Proximity 19 Click | [Click Here](./clicks/proximity19) | Proximity 2 Click | [Click Here](./clicks/proximity2) |
-| Proximity 20 Click | [Click Here](./clicks/proximity20) | Proximity 21 Click | [Click Here](./clicks/proximity21) |
-| Proximity 22 Click | [Click Here](./clicks/proximity22) | Proximity 23 Click | [Click Here](./clicks/proximity23) |
-| Proximity 24 Click | [Click Here](./clicks/proximity24) | Proximity 25 Click | [Click Here](./clicks/proximity25) |
-| Proximity 26 Click | [Click Here](./clicks/proximity26) | Proximity 3 Click | [Click Here](./clicks/proximity3) |
-| Proximity 5 Click | [Click Here](./clicks/proximity5) | Proximity 6 Click | [Click Here](./clicks/proximity6) |
-| PROXIMITY 7 Click | [Click Here](./clicks/proximity7) | Proximity 8 Click | [Click Here](./clicks/proximity8) |
-| Proximity 9 Click | [Click Here](./clicks/proximity9) | PS 2 Click | [Click Here](./clicks/ps2) |
-| PULSE Click | [Click Here](./clicks/pulse) | Push Button Click | [Click Here](./clicks/pushbutton) |
-| PWM Click | [Click Here](./clicks/pwm) | PWM 2 Click | [Click Here](./clicks/pwm2) |
-| Pwm Driver Click | [Click Here](./clicks/pwmdriver) | PWR Meter Click | [Click Here](./clicks/pwrmeter) |
-| PWR Meter 2 Click | [Click Here](./clicks/pwrmeter2) | PWR Meter 3 Click | [Click Here](./clicks/pwrmeter3) |
-| PWR Meter 3 90A Click | [Click Here](./clicks/pwrmeter390a) | Qi Receiver Click | [Click Here](./clicks/qireceiver) |
-| Qi RX Click | [Click Here](./clicks/qirx) | Radar Click | [Click Here](./clicks/radar) |
-| Radar 4 Click | [Click Here](./clicks/radar4) | Radiation Click | [Click Here](./clicks/radiation) |
-| RadioStation Click | [Click Here](./clicks/radiostation) | RAK11720 IPEX Click | [Click Here](./clicks/rak11720ipex) |
-| RAK11720 SMA Click | [Click Here](./clicks/rak11720sma) | RAK4630 Click | [Click Here](./clicks/rak4630) |
-| RAQ Click | [Click Here](./clicks/raq) | RC Pulse Click | [Click Here](./clicks/rcpulse) |
-| Rec N Play Click | [Click Here](./clicks/recnplay) | Rec N Play 2 Click | [Click Here](./clicks/recnplay2) |
-| REED Click | [Click Here](./clicks/reed) | Relay Click | [Click Here](./clicks/relay) |
-| Relay 2 Click | [Click Here](./clicks/relay2) | Relay 3 Click | [Click Here](./clicks/relay3) |
-| Relay 4 Click | [Click Here](./clicks/relay4) | Relay 5 Click | [Click Here](./clicks/relay5) |
-| Relay 6 Click | [Click Here](./clicks/relay6) | Relay 7 Click | [Click Here](./clicks/relay7) |
-| Relay 8 Click | [Click Here](./clicks/relay8) | Remote Temp Click | [Click Here](./clicks/remotetemp) |
-| Remote Temp 2 Click | [Click Here](./clicks/remotetemp2) | Remote Temp 3 Click | [Click Here](./clicks/remotetemp3) |
-| Remote Temp 4 Click | [Click Here](./clicks/remotetemp4) | ReRAM Click | [Click Here](./clicks/reram) |
-| ReRAM 2 Click | [Click Here](./clicks/reram2) | RFID Click | [Click Here](./clicks/rfid) |
-| RFID 2 Click | [Click Here](./clicks/rfid2) | RF Meter Click | [Click Here](./clicks/rfmeter) |
-| RF Meter 3 Click | [Click Here](./clicks/rfmeter3) | RF Switch Click | [Click Here](./clicks/rfswitch) |
-| RF Switch 2 Click | [Click Here](./clicks/rfswitch2) | RGB Driver Click | [Click Here](./clicks/rgbdriver) |
-| RGB Ring Click | [Click Here](./clicks/rgbring) | R Meter Click | [Click Here](./clicks/rmeter) |
-| RMS to DC Click | [Click Here](./clicks/rmstodc) | RMS to DC 2 Click | [Click Here](./clicks/rmstodc2) |
-| RN4678 Click | [Click Here](./clicks/rn4678) | RN4870 Click | [Click Here](./clicks/rn4870) |
-| RN4871 Click | [Click Here](./clicks/rn4871) | RNG Click | [Click Here](./clicks/rng) |
-| RNG 2 Click | [Click Here](./clicks/rng2) | ROTARY B Click | [Click Here](./clicks/rotaryb) |
-| Rotary B 2 Click | [Click Here](./clicks/rotaryb2) | ROTARY G Click | [Click Here](./clicks/rotaryg) |
-| ROTARY O Click | [Click Here](./clicks/rotaryo) | Rotary O 2 Click | [Click Here](./clicks/rotaryo2) |
-| ROTARY R Click | [Click Here](./clicks/rotaryr) | Rotary R 2 Click | [Click Here](./clicks/rotaryr2) |
-| Rotary RGB Click | [Click Here](./clicks/rotaryrgb) | Rotary Switch Click | [Click Here](./clicks/rotaryswitch) |
-| Rotary W 2 Click | [Click Here](./clicks/rotaryw2) | ROTARY Y Click | [Click Here](./clicks/rotaryy) |
-| RS232 Click | [Click Here](./clicks/rs232) | RS232 2 Click | [Click Here](./clicks/rs2322) |
-| RS232 3 Click | [Click Here](./clicks/rs2323) | RS232 4 Click | [Click Here](./clicks/rs2324) |
-| RS232 Isolator Click | [Click Here](./clicks/rs232isolator) | RS232 Isolator 2 Click | [Click Here](./clicks/rs232isolator2) |
-| RS232 SPI Click | [Click Here](./clicks/rs232spi) | RS232 to I2C Click | [Click Here](./clicks/rs232toi2c) |
-| RS485 2 Click | [Click Here](./clicks/rs4852) | RS485 3 Click | [Click Here](./clicks/rs4853) |
-| RS485 3V3 Click | [Click Here](./clicks/rs4853v3) | RS485 4 Click | [Click Here](./clicks/rs4854) |
-| RS485 5 Click | [Click Here](./clicks/rs4855) | RS485 5V Click | [Click Here](./clicks/rs4855v) |
-| RS485 6 Click | [Click Here](./clicks/rs4856) | RS485 7 Click | [Click Here](./clicks/rs4857) |
-| RS485 8 Click | [Click Here](./clicks/rs4858) | RS485 Isolator Click | [Click Here](./clicks/rs485isolator) |
-| RS485 Isolator 2 Click | [Click Here](./clicks/rs485isolator2) | RS485 Isolator 3 Click | [Click Here](./clicks/rs485isolator3) |
-| RS485 Isolator 4 Click | [Click Here](./clicks/rs485isolator4) | RS485 Isolator 5 Click | [Click Here](./clicks/rs485isolator5) |
-| RS Transceiver Click | [Click Here](./clicks/rstransceiver) | RTC Click | [Click Here](./clicks/rtc) |
-| RTC 10 Click | [Click Here](./clicks/rtc10) | RTC 11 Click | [Click Here](./clicks/rtc11) |
-| RTC 12 Click | [Click Here](./clicks/rtc12) | RTC 13 Click | [Click Here](./clicks/rtc13) |
-| RTC 14 Click | [Click Here](./clicks/rtc14) | RTC 15 Click | [Click Here](./clicks/rtc15) |
-| RTC 16 Click | [Click Here](./clicks/rtc16) | RTC 17 Click | [Click Here](./clicks/rtc17) |
-| RTC 18 Click | [Click Here](./clicks/rtc18) | RTC 19 Click | [Click Here](./clicks/rtc19) |
-| RTC 2 Click | [Click Here](./clicks/rtc2) | RTC 20 Click | [Click Here](./clicks/rtc20) |
-| RTC 21 Click | [Click Here](./clicks/rtc21) | RTC 22 Click | [Click Here](./clicks/rtc22) |
-| RTC 23 Click | [Click Here](./clicks/rtc23) | RTC 24 Click | [Click Here](./clicks/rtc24) |
-| RTC 25 Click | [Click Here](./clicks/rtc25) | RTC 26 Click | [Click Here](./clicks/rtc26) |
-| RTC 27 Click | [Click Here](./clicks/rtc27) | RTC 3 Click | [Click Here](./clicks/rtc3) |
-| RTC 4 Click | [Click Here](./clicks/rtc4) | RTC 5 Click | [Click Here](./clicks/rtc5) |
-| RTC 6 Click | [Click Here](./clicks/rtc6) | RTC 7 Click | [Click Here](./clicks/rtc7) |
-| RTC 8 Click | [Click Here](./clicks/rtc8) | RTC 9 Click | [Click Here](./clicks/rtc9) |
-| RTD Click | [Click Here](./clicks/rtd) | RTD 2 Click | [Click Here](./clicks/rtd2) |
-| RTD 4 Click | [Click Here](./clicks/rtd4) | RTK Base Click | [Click Here](./clicks/rtkbase) |
-| RTK Rover Click | [Click Here](./clicks/rtkrover) | RTLS UWB Click | [Click Here](./clicks/rtlsuwb) |
-| RYB080I Click | [Click Here](./clicks/ryb080i) | SAML Touch Click | [Click Here](./clicks/samltouch) |
-| Scanner Click | [Click Here](./clicks/scanner) | SE051 Plug n Trust Click | [Click Here](./clicks/se051plugntrust) |
+| ETH 3 Click | [Click Here](./clicks/eth3) | EtherCAT Click | [Click Here](./clicks/ethercat) |
+| ETH WIZ Click | [Click Here](./clicks/ethwiz) | ETH WIZ 3 Click | [Click Here](./clicks/ethwiz3) |
+| EVC Click | [Click Here](./clicks/evc) | Excelon LP Click | [Click Here](./clicks/excelonlp) |
+| Excelon-Ultra Click | [Click Here](./clicks/excelonultra) | Expand Click | [Click Here](./clicks/expand) |
+| Expand 10 Click | [Click Here](./clicks/expand10) | Expand 11 Click | [Click Here](./clicks/expand11) |
+| Expand 12 Click | [Click Here](./clicks/expand12) | Expand 13 Click | [Click Here](./clicks/expand13) |
+| Expand 14 Click | [Click Here](./clicks/expand14) | Expand 15 Click | [Click Here](./clicks/expand15) |
+| Expand 16 Click | [Click Here](./clicks/expand16) | Expand 17 Click | [Click Here](./clicks/expand17) |
+| Expand 18 Click | [Click Here](./clicks/expand18) | Expand 19 Click | [Click Here](./clicks/expand19) |
+| Expand 2 Click | [Click Here](./clicks/expand2) | Expand 20 Click | [Click Here](./clicks/expand20) |
+| Expand 3 Click | [Click Here](./clicks/expand3) | Expand 4 Click | [Click Here](./clicks/expand4) |
+| Expand 5 Click | [Click Here](./clicks/expand5) | Expand 6 Click | [Click Here](./clicks/expand6) |
+| Expand 7 Click | [Click Here](./clicks/expand7) | Expand 8 Click | [Click Here](./clicks/expand8) |
+| Expand 9 Click | [Click Here](./clicks/expand9) | EZO Carrier DO Click | [Click Here](./clicks/ezocarrierdo) |
+| EZO Carrier EC Click | [Click Here](./clicks/ezocarrierec) | EZO Carrier ORP Click | [Click Here](./clicks/ezocarrierorp) |
+| EZO Carrier pH Click | [Click Here](./clicks/ezocarrierph) | EZO Carrier RTD Click | [Click Here](./clicks/ezocarrierrtd) |
+| Fan Click | [Click Here](./clicks/fan) | Fan 2 Click | [Click Here](./clicks/fan2) |
+| Fan 3 Click | [Click Here](./clicks/fan3) | FAN 4 Click | [Click Here](./clicks/fan4) |
+| Fan 5 Click | [Click Here](./clicks/fan5) | Fan 6 Click | [Click Here](./clicks/fan6) |
+| FAN 8 Click | [Click Here](./clicks/fan8) | Fan 9 Click | [Click Here](./clicks/fan9) |
+| Fever Click | [Click Here](./clicks/fever) | Fiber Opt Click | [Click Here](./clicks/fiberopt) |
+| Fingerprint 2 Click | [Click Here](./clicks/fingerprint2) | Fingerprint 3 Click | [Click Here](./clicks/fingerprint3) |
+| Fingerprint 4 Click | [Click Here](./clicks/fingerprint4) | Fingerprint 5 Click | [Click Here](./clicks/fingerprint5) |
+| FLAME Click | [Click Here](./clicks/flame) | Flash Click | [Click Here](./clicks/flash) |
+| Flash 10 Click | [Click Here](./clicks/flash10) | Flash 11 Click | [Click Here](./clicks/flash11) |
+| Flash 12 Click | [Click Here](./clicks/flash12) | Flash 13 Click | [Click Here](./clicks/flash13) |
+| Flash 14 Click | [Click Here](./clicks/flash14) | Flash 15 Click | [Click Here](./clicks/flash15) |
+| Flash 2 Click | [Click Here](./clicks/flash2) | Flash 3 Click | [Click Here](./clicks/flash3) |
+| Flash 4 Click | [Click Here](./clicks/flash4) | Flash 5 Click | [Click Here](./clicks/flash5) |
+| Flash 6 Click | [Click Here](./clicks/flash6) | Flash 7 Click | [Click Here](./clicks/flash7) |
+| Flash 8 Click | [Click Here](./clicks/flash8) | Flash 9 Click | [Click Here](./clicks/flash9) |
+| Flicker Click | [Click Here](./clicks/flicker) | FM Click | [Click Here](./clicks/fm) |
+| Force Click | [Click Here](./clicks/force) | Force 2 Click | [Click Here](./clicks/force2) |
+| Force 3 Click | [Click Here](./clicks/force3) | Force 4 Click | [Click Here](./clicks/force4) |
+| Force 5 Click | [Click Here](./clicks/force5) | Force Cell Click | [Click Here](./clicks/forcecell) |
+| Fram Click | [Click Here](./clicks/fram) | FRAM 2 Click | [Click Here](./clicks/fram2) |
+| FRAM 3 Click | [Click Here](./clicks/fram3) | FRAM 5 Click | [Click Here](./clicks/fram5) |
+| FRAM 6 Click | [Click Here](./clicks/fram6) | FT Click | [Click Here](./clicks/ft) |
+| FTDI Click | [Click Here](./clicks/ftdi) | G2C Click | [Click Here](./clicks/g2c) |
+| G2C 3G Click | [Click Here](./clicks/g2c3g) | GainAMP Click | [Click Here](./clicks/gainamp) |
+| GainAMP 2 Click | [Click Here](./clicks/gainamp2) | GainAMP 3 Click | [Click Here](./clicks/gainamp3) |
+| Gaussmeter Click | [Click Here](./clicks/gaussmeter) | GeoMagnetic Click | [Click Here](./clicks/geomagnetic) |
+| GeoMagnetic 2 Click | [Click Here](./clicks/geomagnetic2) | Gesture Click | [Click Here](./clicks/gesture) |
+| GMR Angle Click | [Click Here](./clicks/gmrangle) | GNSS Click | [Click Here](./clicks/gnss) |
+| GNSS 10 Click | [Click Here](./clicks/gnss10) | GNSS 11 Click | [Click Here](./clicks/gnss11) |
+| GNSS 12 Click | [Click Here](./clicks/gnss12) | GNSS 13 Click | [Click Here](./clicks/gnss13) |
+| GNSS 14 Click | [Click Here](./clicks/gnss14) | GNSS 15 Click | [Click Here](./clicks/gnss15) |
+| GNSS 16 Click | [Click Here](./clicks/gnss16) | GNSS 17 Click | [Click Here](./clicks/gnss17) |
+| GNSS 18 Click | [Click Here](./clicks/gnss18) | GNSS 19 K5-D Click | [Click Here](./clicks/gnss19k5d) |
+| GNSS 19 K5-RTK Click | [Click Here](./clicks/gnss19k5rtk) | GNSS 19 K5-SF Click | [Click Here](./clicks/gnss19k5sf) |
+| GNSS 19 SY-D Click | [Click Here](./clicks/gnss19syd) | GNSS 2 Click | [Click Here](./clicks/gnss2) |
+| GNSS 20 Click | [Click Here](./clicks/gnss20) | GNSS 21 Click | [Click Here](./clicks/gnss21) |
+| GNSS 22 Click | [Click Here](./clicks/gnss22) | GNSS 23 Click | [Click Here](./clicks/gnss23) |
+| GNSS 24 Click | [Click Here](./clicks/gnss24) | GNSS 25 Click | [Click Here](./clicks/gnss25) |
+| GNSS 26 Click | [Click Here](./clicks/gnss26) | GNSS 27 Click | [Click Here](./clicks/gnss27) |
+| GNSS 28 Click | [Click Here](./clicks/gnss28) | GNSS3 Click | [Click Here](./clicks/gnss3) |
+| GNSS4 Click | [Click Here](./clicks/gnss4) | GNSS 5 Click | [Click Here](./clicks/gnss5) |
+| GNSS 6 Click | [Click Here](./clicks/gnss6) | GNSS 7 Click | [Click Here](./clicks/gnss7) |
+| GNSS 8 Click | [Click Here](./clicks/gnss8) | GNSS 9 Click | [Click Here](./clicks/gnss9) |
+| GNSS Antenna Board | [Click Here](./clicks/gnssantenna) | GNSS MAX Click | [Click Here](./clicks/gnssmax) |
+| GNSS MAX 2 Click | [Click Here](./clicks/gnssmax2) | GNSS MAX 3 Click | [Click Here](./clicks/gnssmax3) |
+| GNSS MAX 4 Click | [Click Here](./clicks/gnssmax4) | GNSS RTK Click | [Click Here](./clicks/gnssrtk) |
+| GNSS RTK 2 Click | [Click Here](./clicks/gnssrtk2) | GNSS RTK 3 DA Click | [Click Here](./clicks/gnssrtk3da) |
+| GNSS RTK 3 EA Click | [Click Here](./clicks/gnssrtk3ea) | GNSS RTK 4 Click | [Click Here](./clicks/gnssrtk4) |
+| GNSS RTK 5 Click | [Click Here](./clicks/gnssrtk5) | GNSS ZOE Click | [Click Here](./clicks/gnsszoe) |
+| GPS Click | [Click Here](./clicks/gps) | GPS 3 Click | [Click Here](./clicks/gps3) |
+| GPS 4 Click | [Click Here](./clicks/gps4) | GPS 5 Click | [Click Here](./clicks/gps5) |
+| GPS 6 Click | [Click Here](./clicks/gps6) | Grid-Eye Click | [Click Here](./clicks/grideye) |
+| Grid-EYE 2 Click | [Click Here](./clicks/grideye2) | Grid-EYE 3 Click | [Click Here](./clicks/grideye3) |
+| GSM Click | [Click Here](./clicks/gsm) | GSM 2 Click | [Click Here](./clicks/gsm2) |
+| GSM 3 Click | [Click Here](./clicks/gsm3) | GSM 4 Click | [Click Here](./clicks/gsm4) |
+| GSM 5 Click | [Click Here](./clicks/gsm5) | GSM GNSS Click | [Click Here](./clicks/gsmgnss) |
+| GSM GNSS 2 Click | [Click Here](./clicks/gsmgnss2) | GSM-GPS Click | [Click Here](./clicks/gsmgps) |
+| GSR Click | [Click Here](./clicks/gsr) | Gyro Click | [Click Here](./clicks/gyro) |
+| Gyro 2 Click | [Click Here](./clicks/gyro2) | Gyro 3 Click | [Click Here](./clicks/gyro3) |
+| Gyro 4 Click | [Click Here](./clicks/gyro4) | Gyro 5 Click | [Click Here](./clicks/gyro5) |
+| Gyro 6 Click | [Click Here](./clicks/gyro6) | Gyro 7 Click | [Click Here](./clicks/gyro7) |
+| Gyro 8 Click | [Click Here](./clicks/gyro8) | Gyro 9 Click | [Click Here](./clicks/gyro9) |
+| Hall Current Click | [Click Here](./clicks/hallcurrent) | Hall Current 10 Click | [Click Here](./clicks/hallcurrent10) |
+| Hall Current 11 Click | [Click Here](./clicks/hallcurrent11) | Hall Current 12 Click | [Click Here](./clicks/hallcurrent12) |
+| Hall Current 13 Click | [Click Here](./clicks/hallcurrent13) | Hall Current 14 Click | [Click Here](./clicks/hallcurrent14) |
+| Hall Current 15 Click | [Click Here](./clicks/hallcurrent15) | Hall Current 16 Click | [Click Here](./clicks/hallcurrent16) |
+| Hall Current 17 Click | [Click Here](./clicks/hallcurrent17) | Hall Current 18 Click | [Click Here](./clicks/hallcurrent18) |
+| Hall Current 19 Click | [Click Here](./clicks/hallcurrent19) | Hall Current 2 Click | [Click Here](./clicks/hallcurrent2) |
+| Hall Current 20 Click | [Click Here](./clicks/hallcurrent20) | Hall Current 21 Click | [Click Here](./clicks/hallcurrent21) |
+| Hall Current 22 Click | [Click Here](./clicks/hallcurrent22) | Hall Current 23 Click | [Click Here](./clicks/hallcurrent23) |
+| Hall Current 24 Click | [Click Here](./clicks/hallcurrent24) | Hall Current 25 Click | [Click Here](./clicks/hallcurrent25) |
+| Hall Current 27 Click | [Click Here](./clicks/hallcurrent27) | Hall Current 3 Click | [Click Here](./clicks/hallcurrent3) |
+| Hall Current 4 Click | [Click Here](./clicks/hallcurrent4) | Hall Current 5 Click | [Click Here](./clicks/hallcurrent5) |
+| Hall Current 6 Click | [Click Here](./clicks/hallcurrent6) | Hall Current 7 Click | [Click Here](./clicks/hallcurrent7) |
+| Hall Current 8 120A Click | [Click Here](./clicks/hallcurrent8120a) | Hall Current 8 25A Click | [Click Here](./clicks/hallcurrent825a) |
+| Hall Current 9 Click | [Click Here](./clicks/hallcurrent9) | Hall Switch Click | [Click Here](./clicks/hallswitch) |
+| Hall Switch 2 Click | [Click Here](./clicks/hallswitch2) | Hall Switch 3 Click | [Click Here](./clicks/hallswitch3) |
+| Hall Switch 5 Click | [Click Here](./clicks/hallswitch5) | Hall Switch 6 Click | [Click Here](./clicks/hallswitch6) |
+| Hall Switch 7 Click | [Click Here](./clicks/hallswitch7) | HAPTIC Click | [Click Here](./clicks/haptic) |
+| HAPTIC 2 Click | [Click Here](./clicks/haptic2) | Haptic 3 Click | [Click Here](./clicks/haptic3) |
+| Haptic 4 Click | [Click Here](./clicks/haptic4) | Haptic 5 Click | [Click Here](./clicks/haptic5) |
+| Haptic 6 Click | [Click Here](./clicks/haptic6) | H-Bridge Click | [Click Here](./clicks/hbridge) |
+| H-Bridge 10 Click | [Click Here](./clicks/hbridge10) | H-Bridge 11 Click | [Click Here](./clicks/hbridge11) |
+| H-Bridge 12 Click | [Click Here](./clicks/hbridge12) | H-Bridge 13 Click | [Click Here](./clicks/hbridge13) |
+| H-Bridge 14 Click | [Click Here](./clicks/hbridge14) | H-Bridge 15 Click | [Click Here](./clicks/hbridge15) |
+| H-Bridge 16 Click | [Click Here](./clicks/hbridge16) | H-Bridge 17 Click | [Click Here](./clicks/hbridge17) |
+| H-Bridge 18 Click | [Click Here](./clicks/hbridge18) | H-Bridge 19 Click | [Click Here](./clicks/hbridge19) |
+| H-Bridge 2 Click | [Click Here](./clicks/hbridge2) | H-Bridge 3 Click | [Click Here](./clicks/hbridge3) |
+| H-Bridge 4 Click | [Click Here](./clicks/hbridge4) | H-Bridge 5 Click | [Click Here](./clicks/hbridge5) |
+| H-Bridge 6 Click | [Click Here](./clicks/hbridge6) | H-Bridge 7 Click | [Click Here](./clicks/hbridge7) |
+| H-Bridge 8 Click | [Click Here](./clicks/hbridge8) | H-Bridge 9 Click | [Click Here](./clicks/hbridge9) |
+| H-Bridge Driver Click | [Click Here](./clicks/hbridgedriver) | H-Bridge Driver 2 Click | [Click Here](./clicks/hbridgedriver2) |
+| HDC1000 Click | [Click Here](./clicks/hdc1000) | Headphone AMP Click | [Click Here](./clicks/headphoneamp) |
+| Headphone AMP 2 Click | [Click Here](./clicks/headphoneamp2) | Headphone AMP 3 Click | [Click Here](./clicks/headphoneamp3) |
+| Heart Rate Click | [Click Here](./clicks/heartrate) | Heart Rate 10 Click | [Click Here](./clicks/heartrate10) |
+| Heart Rate 11 Click | [Click Here](./clicks/heartrate11) | Heart Rate 13 Click | [Click Here](./clicks/heartrate13) |
+| Heart Rate 14 Click | [Click Here](./clicks/heartrate14) | Heart Rate 2 Click | [Click Here](./clicks/heartrate2) |
+| Heart rate 3 Click | [Click Here](./clicks/heartrate3) | Heart rate 4 Click | [Click Here](./clicks/heartrate4) |
+| Heart Rate 5 Click | [Click Here](./clicks/heartrate5) | Heart rate 6 Click | [Click Here](./clicks/heartrate6) |
+| Heart Rate 7 Click | [Click Here](./clicks/heartrate7) | Heart Rate 8 Click | [Click Here](./clicks/heartrate8) |
+| Heart Rate 9 Click | [Click Here](./clicks/heartrate9) | Heater Click | [Click Here](./clicks/heater) |
+| HOD CAP Click | [Click Here](./clicks/hodcap) | HOD CAP 2 Click | [Click Here](./clicks/hodcap2) |
+| HTU21D Click | [Click Here](./clicks/htu21d) | Humidity Click | [Click Here](./clicks/humidity) |
+| HVAC Click | [Click Here](./clicks/hvac) | HVAC 2 Click | [Click Here](./clicks/hvac2) |
+| HW Monitor Click | [Click Here](./clicks/hwmonitor) | HW Monitor 2 Click | [Click Here](./clicks/hwmonitor2) |
+| HW Monitor 3 Click | [Click Here](./clicks/hwmonitor3) | Hydrogen Click | [Click Here](./clicks/hydrogen) |
+| Hydrogen 2 Click | [Click Here](./clicks/hydrogen2) | Hydro Probe Click | [Click Here](./clicks/hydroprobe) |
+| Hz to V Click | [Click Here](./clicks/hztov) | HZ to V 2 Click | [Click Here](./clicks/hztov2) |
+| I2C 1-Wire Click | [Click Here](./clicks/i2c1wire) | I2C 1-Wire 2  Click | [Click Here](./clicks/i2c1wire2) |
+| I2C Extend Click | [Click Here](./clicks/i2cextend) | I2C Extend 2 Click | [Click Here](./clicks/i2cextend2) |
+| I2C isolator Click | [Click Here](./clicks/i2cisolator) | I2C Isolator 2 Click | [Click Here](./clicks/i2cisolator2) |
+| I2C Isolator 3 Click | [Click Here](./clicks/i2cisolator3) | I2C Isolator 4 Click | [Click Here](./clicks/i2cisolator4) |
+| I2C Isolator 5 Click | [Click Here](./clicks/i2cisolator5) | I2C Isolator 6 Click | [Click Here](./clicks/i2cisolator6) |
+| I2C Isolator 7 Click | [Click Here](./clicks/i2cisolator7) | I2C MUX Click | [Click Here](./clicks/i2cmux) |
+| I2C MUX 2 Click | [Click Here](./clicks/i2cmux2) | I2C MUX 3 Click | [Click Here](./clicks/i2cmux3) |
+| I2C MUX 4 Click | [Click Here](./clicks/i2cmux4) | I2C MUX 5 Click | [Click Here](./clicks/i2cmux5) |
+| I2C MUX 6 Click | [Click Here](./clicks/i2cmux6) | I2C MUX 7 Click | [Click Here](./clicks/i2cmux7) |
+| I2C MUX 8 Click | [Click Here](./clicks/i2cmux8) | I2C MUX 9 Click | [Click Here](./clicks/i2cmux9) |
+| I2C Repeater Click | [Click Here](./clicks/i2crepeater) | I2C Scanner | [Click Here](./clicks/i2cscanner) |
+| I2C to CAN Click | [Click Here](./clicks/i2ctocan) | I2C to SPI Click | [Click Here](./clicks/i2ctospi) |
+| iButton Click | [Click Here](./clicks/ibutton) | Illuminance Click | [Click Here](./clicks/illuminance) |
+| Inclinometer Click | [Click Here](./clicks/inclinometer) | Inclinometer 2 Click | [Click Here](./clicks/inclinometer2) |
+| Inclinometer 3 Click | [Click Here](./clicks/inclinometer3) | Inclinometer 4 Click | [Click Here](./clicks/inclinometer4) |
+| Index Counter Click | [Click Here](./clicks/indexcounter) | IoT ExpressLink Click | [Click Here](./clicks/iotexpresslink) |
+| IoT ExpressLink 2 Click | [Click Here](./clicks/iotexpresslink2) | IoT ExpressLink 3 Click | [Click Here](./clicks/iotexpresslink3) |
+| IPD 2 Click | [Click Here](./clicks/ipd2) | IPD 2015 Click | [Click Here](./clicks/ipd2015) |
+| IPD 2017 Click | [Click Here](./clicks/ipd2017) | IPS Display Click | [Click Here](./clicks/ipsdisplay) |
+| IPS Display 2 Click | [Click Here](./clicks/ipsdisplay2) | IPS Display 3 Click | [Click Here](./clicks/ipsdisplay3) |
+| iqRF Click | [Click Here](./clicks/iqrf) | iqRF 2 Click | [Click Here](./clicks/iqrf2) |
+| IR Click | [Click Here](./clicks/ir) | IR 2 Click | [Click Here](./clicks/ir2) |
+| IR Beacon Click | [Click Here](./clicks/irbeacon) | IrDA 2 Click | [Click Here](./clicks/irda2) |
+| IrDA 3 Click | [Click Here](./clicks/irda3) | IrDA 4 Click | [Click Here](./clicks/irda4) |
+| IR distance Click | [Click Here](./clicks/irdistance) | Ir Eclipse Click | [Click Here](./clicks/ireclipse) |
+| IR Eclipse 2 Click | [Click Here](./clicks/ireclipse2) | IR Gesture Click | [Click Here](./clicks/irgesture) |
+| IR Gesture 2 Click | [Click Here](./clicks/irgesture2) | IR Gesture 3 Click | [Click Here](./clicks/irgesture3) |
+| IR Grid Click | [Click Here](./clicks/irgrid) | IR Grid 2 Click | [Click Here](./clicks/irgrid2) |
+| IR Grid 3 Click | [Click Here](./clicks/irgrid3) | IR Grid 4 Click | [Click Here](./clicks/irgrid4) |
+| IR Grid 5 Click | [Click Here](./clicks/irgrid5) | IRNSS Click | [Click Here](./clicks/irnss) |
+| IR reflect Click | [Click Here](./clicks/irreflect) | IR SENSE Click | [Click Here](./clicks/irsense) |
+| IR Sense 2 Click | [Click Here](./clicks/irsense2) | IR Sense 3 Click | [Click Here](./clicks/irsense3) |
+| IR Sense 4 Click | [Click Here](./clicks/irsense4) | IR Sense 5 Click | [Click Here](./clicks/irsense5) |
+| IR Sense 6 Click | [Click Here](./clicks/irsense6) | IR Sense 7 Click | [Click Here](./clicks/irsense7) |
+| IrThermo 2 Click | [Click Here](./clicks/irthermo2) | IrThermo 3 Click | [Click Here](./clicks/irthermo3) |
+| IrThermo 3V3 Click | [Click Here](./clicks/irthermo3v3) | IR Thermo 4 Click | [Click Here](./clicks/irthermo4) |
+| IrThermo 5V Click | [Click Here](./clicks/irthermo5v) | ISM Click | [Click Here](./clicks/ism) |
+| ISM 3 Click | [Click Here](./clicks/ism3) | ISM 5 Click | [Click Here](./clicks/ism5) |
+| ISM 7 Click | [Click Here](./clicks/ism7) | ISM 8 Click | [Click Here](./clicks/ism8) |
+| ISM 9 Click | [Click Here](./clicks/ism9) | ISM RX Click | [Click Here](./clicks/ismrx) |
+| ISM RX 2 Click | [Click Here](./clicks/ismrx2) | ISM RX 3 Click | [Click Here](./clicks/ismrx3) |
+| ISM TX Click | [Click Here](./clicks/ismtx) | ISO 9141 Click | [Click Here](./clicks/iso9141) |
+| ISO ADC Click | [Click Here](./clicks/isoadc) | ISO ADC 2 Click | [Click Here](./clicks/isoadc2) |
+| ISO ADC 3 Click | [Click Here](./clicks/isoadc3) | ISO ADC 5 Click | [Click Here](./clicks/isoadc5) |
+| ISO ADC 6 Click | [Click Here](./clicks/isoadc6) | ISO ADC 7 Click | [Click Here](./clicks/isoadc7) |
+| Joystick Click | [Click Here](./clicks/joystick) | Joystick 2 Click | [Click Here](./clicks/joystick2) |
+| Joystick 3 Click | [Click Here](./clicks/joystick3) | Joystick 4 Click | [Click Here](./clicks/joystick4) |
+| Keylock Click | [Click Here](./clicks/keylock) | Key Lock 2 Click | [Click Here](./clicks/keylock2) |
+| Knob Click | [Click Here](./clicks/knob) | LBAND RTK Click | [Click Here](./clicks/lbandrtk) |
+| LCD mini Click | [Click Here](./clicks/lcdmini) | LCD Mono Click | [Click Here](./clicks/lcdmono) |
+| LDC Click | [Click Here](./clicks/ldc) | LDC 1000 Click | [Click Here](./clicks/ldc1000) |
+| LDC 1101 Click | [Click Here](./clicks/ldc1101) | LDC 2 Click | [Click Here](./clicks/ldc2) |
+| LDC Touch Click | [Click Here](./clicks/ldctouch) | LDO Click | [Click Here](./clicks/ldo) |
+| LED DRIVER Click | [Click Here](./clicks/leddriver) | LED Driver 10 Click | [Click Here](./clicks/leddriver10) |
+| LED Driver 11 Click | [Click Here](./clicks/leddriver11) | LED Driver 12 Click | [Click Here](./clicks/leddriver12) |
+| LED Driver 13 Click | [Click Here](./clicks/leddriver13) | LED Driver 14 Click | [Click Here](./clicks/leddriver14) |
+| LED Driver 15 Click | [Click Here](./clicks/leddriver15) | LED Driver 16 Click | [Click Here](./clicks/leddriver16) |
+| LED Driver 17 Click | [Click Here](./clicks/leddriver17) | LED Driver 18 Click | [Click Here](./clicks/leddriver18) |
+| LED Driver 19 Click | [Click Here](./clicks/leddriver19) | LED Driver 2 Click | [Click Here](./clicks/leddriver2) |
+| LED Driver 23 Click | [Click Here](./clicks/leddriver23) | LED Driver 3 Click | [Click Here](./clicks/leddriver3) |
+| LED Driver 4 Click | [Click Here](./clicks/leddriver4) | Led Driver 5 Click | [Click Here](./clicks/leddriver5) |
+| LED driver 6 Click | [Click Here](./clicks/leddriver6) | LED Driver 7 Click | [Click Here](./clicks/leddriver7) |
+| LED Driver 8 Click | [Click Here](./clicks/leddriver8) | LED Driver 9 Click | [Click Here](./clicks/leddriver9) |
+| LED Flash Click | [Click Here](./clicks/ledflash) | Led Flash 2 Click | [Click Here](./clicks/ledflash2) |
+| LED Flash 3 Click | [Click Here](./clicks/ledflash3) | LED Flash 4 Click | [Click Here](./clicks/ledflash4) |
+| LED Ring 2 Click | [Click Here](./clicks/ledring2) | Led ring R Click | [Click Here](./clicks/ledringr) |
+| LEM Click | [Click Here](./clicks/lem) | Life Metrics Click | [Click Here](./clicks/lifemetrics) |
+| Light Click | [Click Here](./clicks/light) | Light 2 Click | [Click Here](./clicks/light2) |
+| Light 3 Click | [Click Here](./clicks/light3) | Light 4 Click | [Click Here](./clicks/light4) |
+| Light 5 Click | [Click Here](./clicks/light5) | Light 6 Click | [Click Here](./clicks/light6) |
+| LightHz Click | [Click Here](./clicks/lighthz) | Light mix-sens Click | [Click Here](./clicks/lightmixsens) |
+| LightRanger Click | [Click Here](./clicks/lightranger) | LightRanger 10 Click | [Click Here](./clicks/lightranger10) |
+| LightRanger 11 Click | [Click Here](./clicks/lightranger11) | LightRanger 12 Click | [Click Here](./clicks/lightranger12) |
+| LightRanger 13 Click | [Click Here](./clicks/lightranger13) | LightRanger 14 Click | [Click Here](./clicks/lightranger14) |
+| LightRanger 2 Click | [Click Here](./clicks/lightranger2) | LightRanger 3 Click | [Click Here](./clicks/lightranger3) |
+| LightRanger 4 Click | [Click Here](./clicks/lightranger4) | LightRanger 5 Click | [Click Here](./clicks/lightranger5) |
+| LightRanger 7 Click | [Click Here](./clicks/lightranger7) | LightRanger 8 Click | [Click Here](./clicks/lightranger8) |
+| LightRanger 9 Click | [Click Here](./clicks/lightranger9) | Light Temp Click | [Click Here](./clicks/lighttemp) |
+| LIN Click | [Click Here](./clicks/lin) | Line Follower Click | [Click Here](./clicks/linefollower) |
+| Line Follower 2 Click | [Click Here](./clicks/linefollower2) | LIN HALL Click | [Click Here](./clicks/linhall) |
+| LIN Hall 2 Click | [Click Here](./clicks/linhall2) | LLC I2C Click | [Click Here](./clicks/llci2c) |
+| LLC SPI Click | [Click Here](./clicks/llcspi) | L meter Click | [Click Here](./clicks/lmeter) |
+| Load cell Click | [Click Here](./clicks/loadcell) | Load Cell 2 Click | [Click Here](./clicks/loadcell2) |
+| Load Cell 3 Click | [Click Here](./clicks/loadcell3) | Load Cell 4 Click | [Click Here](./clicks/loadcell4) |
+| Load Cell 5 Click | [Click Here](./clicks/loadcell5) | Load Cell 6 Click | [Click Here](./clicks/loadcell6) |
+| Load Cell 7 Click | [Click Here](./clicks/loadcell7) | Load Cell 8 Click | [Click Here](./clicks/loadcell8) |
+| LPG Click | [Click Here](./clicks/lpg) | LPS22HB Click | [Click Here](./clicks/lps22hb) |
+| LP WiFi Click | [Click Here](./clicks/lpwifi) | LR Click | [Click Here](./clicks/lr) |
+| LR 10 Click | [Click Here](./clicks/lr10) | LR 11 868MHz Click | [Click Here](./clicks/lr11868mhz) |
+| LR 11 915MHz Click | [Click Here](./clicks/lr11915mhz) | LR 12 Click | [Click Here](./clicks/lr12) |
+| LR 14 Click | [Click Here](./clicks/lr14) | LR 15 Click | [Click Here](./clicks/lr15) |
+| LR 16 Click | [Click Here](./clicks/lr16) | LR 2 Click | [Click Here](./clicks/lr2) |
+| LR 3 Click | [Click Here](./clicks/lr3) | LR 4 Click | [Click Here](./clicks/lr4) |
+| LR 5 Click | [Click Here](./clicks/lr5) | LR 6 Click | [Click Here](./clicks/lr6) |
+| LR 9 Click | [Click Here](./clicks/lr9) | LR IoT Click | [Click Here](./clicks/lriot) |
+| LSM303AGR Click | [Click Here](./clicks/lsm303agr) | LSM6DSL Click | [Click Here](./clicks/lsm6dsl) |
+| LTE Cat.1 10 Click | [Click Here](./clicks/ltecat110) | LTE Cat.1 2 Click | [Click Here](./clicks/ltecat12) |
+| LTE Cat.1 3 AUX Click | [Click Here](./clicks/ltecat13aux) | LTE Cat.1 3 EX Click | [Click Here](./clicks/ltecat13ex) |
+| LTE Cat.1 3 NAX Click | [Click Here](./clicks/ltecat13nax) | LTE Cat.1 5 Click | [Click Here](./clicks/ltecat15) |
+| LTE Cat.1 5 EU Click | [Click Here](./clicks/ltecat15eu) | LTE Cat.1 5 NA Click | [Click Here](./clicks/ltecat15na) |
+| LTE Cat.1 6 Click | [Click Here](./clicks/ltecat16) | LTE Cat.1 7 Click | [Click Here](./clicks/ltecat17) |
+| LTE Cat.1 8 Click | [Click Here](./clicks/ltecat18) | LTE Cat.1-EU Click | [Click Here](./clicks/ltecat1eu) |
+| LTE Cat.1-US Click | [Click Here](./clicks/ltecat1us) | LTE Cat.4 Click | [Click Here](./clicks/ltecat4) |
+| LTE Cat.4 3 Click | [Click Here](./clicks/ltecat43) | LTE IoT Click | [Click Here](./clicks/lteiot) |
+| LTE IoT 10 Click | [Click Here](./clicks/lteiot10) | LTE IoT 11 Click | [Click Here](./clicks/lteiot11) |
+| LTE IoT 12 Click | [Click Here](./clicks/lteiot12) | LTE IoT 13 Click | [Click Here](./clicks/lteiot13) |
+| LTE IoT 14 Click | [Click Here](./clicks/lteiot14) | LTE IoT 15 Click | [Click Here](./clicks/lteiot15) |
+| LTE IoT 16 Click | [Click Here](./clicks/lteiot16) | LTE IoT 17 Click | [Click Here](./clicks/lteiot17) |
+| LTE IoT 19 Click | [Click Here](./clicks/lteiot19) | LTE IoT 2 Click | [Click Here](./clicks/lteiot2) |
+| LTE IoT 23 Click | [Click Here](./clicks/lteiot23) | LTE IoT 24 Click | [Click Here](./clicks/lteiot24) |
+| LTE IoT 3 Click | [Click Here](./clicks/lteiot3) | LTE IoT 4 Click | [Click Here](./clicks/lteiot4) |
+| LTE IoT 5 Click | [Click Here](./clicks/lteiot5) | LTE IoT 6 Click | [Click Here](./clicks/lteiot6) |
+| LTE IoT 7 Click | [Click Here](./clicks/lteiot7) | LTE IoT 8 Click | [Click Here](./clicks/lteiot8) |
+| LTE IoT 9 Click | [Click Here](./clicks/lteiot9) | LYRA 24P Click | [Click Here](./clicks/lyra24p) |
+| MAC Address Click | [Click Here](./clicks/macaddress) | MagAccel Click | [Click Here](./clicks/magaccel) |
+| Magic RFID Click | [Click Here](./clicks/magicrfid) | Magnetic linear Click | [Click Here](./clicks/magneticlinear) |
+| Magnetic Rotary Click | [Click Here](./clicks/magneticrotary) | Magnetic Rotary 2 Click | [Click Here](./clicks/magneticrotary2) |
+| Magnetic Rotary 3 Click | [Click Here](./clicks/magneticrotary3) | Magnetic Rotary 4 Click | [Click Here](./clicks/magneticrotary4) |
+| Magnetic Rotary 5 Click | [Click Here](./clicks/magneticrotary5) | Magnetic Rotary 6 Click | [Click Here](./clicks/magneticrotary6) |
+| MAGNETO Click | [Click Here](./clicks/magneto) | Magneto 10 Click | [Click Here](./clicks/magneto10) |
+| Magneto 11 Click | [Click Here](./clicks/magneto11) | Magneto 12 Click | [Click Here](./clicks/magneto12) |
+| Magneto 13 Click | [Click Here](./clicks/magneto13) | Magneto 14 Click | [Click Here](./clicks/magneto14) |
+| Magneto 2 Click | [Click Here](./clicks/magneto2) | MAGNETO 4 Click | [Click Here](./clicks/magneto4) |
+| Magneto 5 Click | [Click Here](./clicks/magneto5) | Magneto 6 Click | [Click Here](./clicks/magneto6) |
+| Magneto 7 Click | [Click Here](./clicks/magneto7) | Magneto 8 Click | [Click Here](./clicks/magneto8) |
+| Magneto 9 Click | [Click Here](./clicks/magneto9) | Manometer Click | [Click Here](./clicks/manometer) |
+| Manometer 2 Click | [Click Here](./clicks/manometer2) | Matrix G Click | [Click Here](./clicks/matrixg) |
+| Matrix R Click | [Click Here](./clicks/matrixr) | Matrix RGB Click | [Click Here](./clicks/matrixrgb) |
+| M-Bus Master Click | [Click Here](./clicks/mbusmaster) | M-BUS RF 2  Click | [Click Here](./clicks/mbusrf2) |
+| M-BUS RF 3 Click | [Click Here](./clicks/mbusrf3) | M-BUS RF 4 Click | [Click Here](./clicks/mbusrf4) |
+| M-BUS RF 5 Click | [Click Here](./clicks/mbusrf5) | M-Bus Slave Click | [Click Here](./clicks/mbusslave) |
+| MCP16331 Click | [Click Here](./clicks/mcp16331) | MCP16331 INV Click | [Click Here](./clicks/mcp16331inv) |
+| MCP1664 Click | [Click Here](./clicks/mcp1664) | MCP2003B Click | [Click Here](./clicks/mcp2003b) |
+| MCP2517FD Click | [Click Here](./clicks/mcp2517fd) | MCP251863 Click | [Click Here](./clicks/mcp251863) |
+| MCP2518FD Click | [Click Here](./clicks/mcp2518fd) | MCP2542 Click | [Click Here](./clicks/mcp2542) |
+| MCP73213 Click | [Click Here](./clicks/mcp73213) | MCP73871 Click | [Click Here](./clicks/mcp73871) |
+| mCurrent Sens Click | [Click Here](./clicks/mcurrentsens) | MDBT42Q Click | [Click Here](./clicks/mdbt42q) |
+| Methane Click | [Click Here](./clicks/methane) | Mic Click | [Click Here](./clicks/mic) |
+| MIC 2 Click | [Click Here](./clicks/mic2) | MIC23099 Click | [Click Here](./clicks/mic23099) |
+| MIC24045 Click | [Click Here](./clicks/mic24045) | MIC24055 Click | [Click Here](./clicks/mic24055) |
+| MIC 3 Click | [Click Here](./clicks/mic3) | MIC33153 Click | [Click Here](./clicks/mic33153) |
+| MICRF RX Click | [Click Here](./clicks/micrfrx) | MICRF RX 2 Click | [Click Here](./clicks/micrfrx2) |
+| MICRF TX Click | [Click Here](./clicks/micrftx) | Micro Pump Click | [Click Here](./clicks/micropump) |
+| microSD Click | [Click Here](./clicks/microsd) | Microwave Click | [Click Here](./clicks/microwave) |
+| Microwave 2 Click | [Click Here](./clicks/microwave2) | Microwave 4 Click | [Click Here](./clicks/microwave4) |
+| Microwave 5 Click | [Click Here](./clicks/microwave5) | Microwave 6 Click | [Click Here](./clicks/microwave6) |
+| MiWi Click | [Click Here](./clicks/miwi) | MiWi 2 Click | [Click Here](./clicks/miwi2) |
+| ML Vibro Sens Click | [Click Here](./clicks/mlvibrosens) | Moisture Click | [Click Here](./clicks/moisture) |
+| Monarch Adapter Click | [Click Here](./clicks/monarchadapter) | Mosaic Click | [Click Here](./clicks/mosaic) |
+| Mosaic 2 Click | [Click Here](./clicks/mosaic2) | MOTION Click | [Click Here](./clicks/motion) |
+| Motion 2 Click | [Click Here](./clicks/motion2) | Motion 3 Click | [Click Here](./clicks/motion3) |
+| Motion 4 Click | [Click Here](./clicks/motion4) | MP3 Click | [Click Here](./clicks/mp3) |
+| MP3 2 Click | [Click Here](./clicks/mp32) | MPU 9DOF Click | [Click Here](./clicks/mpu9dof) |
+| MPU IMU Click | [Click Here](./clicks/mpuimu) | MRAM Click | [Click Here](./clicks/mram) |
+| MRAM 2 Click | [Click Here](./clicks/mram2) | MRAM 3 Click | [Click Here](./clicks/mram3) |
+| MRAM 4 Click | [Click Here](./clicks/mram4) | MRAM 5 Click | [Click Here](./clicks/mram5) |
+| MR Angle Click | [Click Here](./clicks/mrangle) | Multimeter Click | [Click Here](./clicks/multimeter) |
+| Multi Stepper TB62261 Click | [Click Here](./clicks/multisteppertb62261) | Multi Stepper TB62262 Click | [Click Here](./clicks/multisteppertb62262) |
+| Multi Stepper TB62269 Click | [Click Here](./clicks/multisteppertb62269) | Multi Stepper TB67S101 Click | [Click Here](./clicks/multisteppertb67s101) |
+| Multi Stepper TB67S102 Click | [Click Here](./clicks/multisteppertb67s102) | Multi Stepper TB67S109 Click | [Click Here](./clicks/multisteppertb67s109) |
+| Multi Stepper TB67S209 Click | [Click Here](./clicks/multisteppertb67s209) | Multi Stepper TB67S261 Click | [Click Here](./clicks/multisteppertb67s261) |
+| Multi Stepper TB67S269 Click | [Click Here](./clicks/multisteppertb67s269) | MUX Click | [Click Here](./clicks/mux) |
+| MUX 10 Click | [Click Here](./clicks/mux10) | MUX 2 Click | [Click Here](./clicks/mux2) |
+| MUX 3 Click | [Click Here](./clicks/mux3) | MUX 4 Click | [Click Here](./clicks/mux4) |
+| MUX 5 Click | [Click Here](./clicks/mux5) | MUX 9 Click | [Click Here](./clicks/mux9) |
+| NanoBeacon Click | [Click Here](./clicks/nanobeacon) | Nano GPS Click | [Click Here](./clicks/nanogps) |
+| Nano GPS 2 Click | [Click Here](./clicks/nanogps2) | Nano GPS 3 Click | [Click Here](./clicks/nanogps3) |
+| Nano LR Click | [Click Here](./clicks/nanolr) | Nano Power Click | [Click Here](./clicks/nanopower) |
+| Nano Power 2 Click | [Click Here](./clicks/nanopower2) | Nano Power 3 Click | [Click Here](./clicks/nanopower3) |
+| NB IoT Click | [Click Here](./clicks/nbiot) | NB IoT 2 Click | [Click Here](./clicks/nbiot2) |
+| NB IoT 4 Click | [Click Here](./clicks/nbiot4) | NB IoT 5 Click | [Click Here](./clicks/nbiot5) |
+| NB IoT 6 Click | [Click Here](./clicks/nbiot6) | NB IoT 7 Click | [Click Here](./clicks/nbiot7) |
+| NDIR CO2 Click | [Click Here](./clicks/ndirco2) | NeoMesh 2 Click | [Click Here](./clicks/neomesh2) |
+| NeoMesh 868MHz Click | [Click Here](./clicks/neomesh868mhz) | NeoMesh 915MHz Click | [Click Here](./clicks/neomesh915mhz) |
+| NFC Click | [Click Here](./clicks/nfc) | NFC 2 Click | [Click Here](./clicks/nfc2) |
+| NFC 3 Click | [Click Here](./clicks/nfc3) | NFC 4 Click | [Click Here](./clicks/nfc4) |
+| NFC 5 Click | [Click Here](./clicks/nfc5) | NFC 6 Click | [Click Here](./clicks/nfc6) |
+| NFC 7 I2C Click | [Click Here](./clicks/nfc7i2c) | NFC 7 SPI Click | [Click Here](./clicks/nfc7spi) |
+| NFC 9 Click | [Click Here](./clicks/nfc9) | NFC Extend Click | [Click Here](./clicks/nfcextend) |
+| NFC Tag Click | [Click Here](./clicks/nfctag) | NFC Tag 2 Click | [Click Here](./clicks/nfctag2) |
+| NFC Tag 4 Click | [Click Here](./clicks/nfctag4) | NFC Tag 5 Click | [Click Here](./clicks/nfctag5) |
+| NINA-B222 Click | [Click Here](./clicks/ninab222) | NINA-B416 Click | [Click Here](./clicks/ninab416) |
+| NINA-W152 Click | [Click Here](./clicks/ninaw152) | Nixie Power IN-12B Click | [Click Here](./clicks/nixiepowerin12b) |
+| NO2 Click | [Click Here](./clicks/no2) | NO2 2 Click | [Click Here](./clicks/no22) |
+| Noise Click | [Click Here](./clicks/noise) | NORA-B266 Click | [Click Here](./clicks/norab266) |
+| N-PLC Click | [Click Here](./clicks/nplc) | nRF C Click | [Click Here](./clicks/nrfc) |
+| nRF S Click | [Click Here](./clicks/nrfs) | nRF T Click | [Click Here](./clicks/nrft) |
+| NTAG 5 Link Click | [Click Here](./clicks/ntag5link) | nvSRAM Click | [Click Here](./clicks/nvsram) |
+| nvSRAM 2 Click | [Click Here](./clicks/nvsram2) | nvSRAM 3 Click | [Click Here](./clicks/nvsram3) |
+| nvSRAM 4 Click | [Click Here](./clicks/nvsram4) | OBDII Click | [Click Here](./clicks/obdii) |
+| OLED B Click | [Click Here](./clicks/oledb) | OLED C Click | [Click Here](./clicks/oledc) |
+| OLED Switch Click | [Click Here](./clicks/oledswitch) | OLED W Click | [Click Here](./clicks/oledw) |
+| OLED W 2 Click | [Click Here](./clicks/oledw2) | One Shot Click | [Click Here](./clicks/oneshot) |
+| OOK RX Click | [Click Here](./clicks/ookrx) | OOK TX Click | [Click Here](./clicks/ooktx) |
+| OPTO Click | [Click Here](./clicks/opto) | Opto 2 Click | [Click Here](./clicks/opto2) |
+| Opto 3 Click | [Click Here](./clicks/opto3) | OPTO 4 Click | [Click Here](./clicks/opto4) |
+| Opto 5 Click | [Click Here](./clicks/opto5) | Opto 7 Click | [Click Here](./clicks/opto7) |
+| Opto 8 Click | [Click Here](./clicks/opto8) | Opto Encoder Click | [Click Here](./clicks/optoencoder) |
+| Opto Encoder 2 Click | [Click Here](./clicks/optoencoder2) | Opto Encoder 3 Click | [Click Here](./clicks/optoencoder3) |
+| Opto Encoder 4 Click | [Click Here](./clicks/optoencoder4) | Opto Encoder 5 Click | [Click Here](./clicks/optoencoder5) |
+| Opto Encoder 6 Click | [Click Here](./clicks/optoencoder6) | Opto Encoder 7 Click | [Click Here](./clicks/optoencoder7) |
+| OSD Click | [Click Here](./clicks/osd) | Oximeter Click | [Click Here](./clicks/oximeter) |
+| Oximeter2 Click | [Click Here](./clicks/oximeter2) | Oximeter 3 Click | [Click Here](./clicks/oximeter3) |
+| Oximeter 5 Click | [Click Here](./clicks/oximeter5) | Ozone 2 Click | [Click Here](./clicks/ozone2) |
+| Ozone 3 Click | [Click Here](./clicks/ozone3) | PAC1711 Click | [Click Here](./clicks/pac1711) |
+| PAC1720 Click | [Click Here](./clicks/pac1720) | PAC1811 Click | [Click Here](./clicks/pac1811) |
+| PAC1921 Click | [Click Here](./clicks/pac1921) | Pac1934 Click | [Click Here](./clicks/pac1934) |
+| PAC1944 Click | [Click Here](./clicks/pac1944) | PAC1954 Click | [Click Here](./clicks/pac1954) |
+| PCR Click | [Click Here](./clicks/pcr) | Pedometer Click | [Click Here](./clicks/pedometer) |
+| Pedometer 3 Click | [Click Here](./clicks/pedometer3) | Peltier Click | [Click Here](./clicks/peltier) |
+| pH Click | [Click Here](./clicks/ph) | pH 2 Click | [Click Here](./clicks/ph2) |
+| PHT Click | [Click Here](./clicks/pht) | Piezo Accel Click | [Click Here](./clicks/piezoaccel) |
+| Piezo Accel 2 25g Click | [Click Here](./clicks/piezoaccel225g) | Piezo Accel 2 50g Click | [Click Here](./clicks/piezoaccel250g) |
+| Piezo Driver Click | [Click Here](./clicks/piezodriver) | PIR Click | [Click Here](./clicks/pir) |
+| PIR 2 Click | [Click Here](./clicks/pir2) | PIR 3 Click | [Click Here](./clicks/pir3) |
+| PIR 4 Click | [Click Here](./clicks/pir4) | Pixi Click | [Click Here](./clicks/pixi) |
+| PLL Click | [Click Here](./clicks/pll) | Plug n Trust Click | [Click Here](./clicks/plugntrust) |
+| PMIC Click | [Click Here](./clicks/pmic) | PMIC 2 Click | [Click Here](./clicks/pmic2) |
+| PMIC 3 Click | [Click Here](./clicks/pmic3) | PMIC 4 Click | [Click Here](./clicks/pmic4) |
+| PoE Source Click | [Click Here](./clicks/poesource) | Pollution Click | [Click Here](./clicks/pollution) |
+| POT Click | [Click Here](./clicks/pot) | POT 2 Click | [Click Here](./clicks/pot2) |
+| Pot 3 Click | [Click Here](./clicks/pot3) | POT 4 Click | [Click Here](./clicks/pot4) |
+| POT 5 Click | [Click Here](./clicks/pot5) | POT 6 Click | [Click Here](./clicks/pot6) |
+| PowerBank Click | [Click Here](./clicks/powerbank) | PowerBank 2 Click | [Click Here](./clicks/powerbank2) |
+| Power Monitor Click | [Click Here](./clicks/powermonitor) | Power Monitor 2 Click | [Click Here](./clicks/powermonitor2) |
+| Power MUX Click | [Click Here](./clicks/powermux) | Power MUX 2 Click | [Click Here](./clicks/powermux2) |
+| Power MUX 3 Click | [Click Here](./clicks/powermux3) | Power Reset Click | [Click Here](./clicks/powerreset) |
+| Power Step Click | [Click Here](./clicks/powerstep) | Power Step 2 Click | [Click Here](./clicks/powerstep2) |
+| Presence Click | [Click Here](./clicks/presence) | PRESS Click | [Click Here](./clicks/press) |
+| Pressure Click | [Click Here](./clicks/pressure) | Pressure 10 Click | [Click Here](./clicks/pressure10) |
+| Pressure 11 Click | [Click Here](./clicks/pressure11) | Pressure 12 Click | [Click Here](./clicks/pressure12) |
+| Pressure 13 Click | [Click Here](./clicks/pressure13) | Pressure 14 Click | [Click Here](./clicks/pressure14) |
+| Pressure 15 Click | [Click Here](./clicks/pressure15) | Pressure 16 Click | [Click Here](./clicks/pressure16) |
+| Pressure 17 Click | [Click Here](./clicks/pressure17) | Pressure 18 Click | [Click Here](./clicks/pressure18) |
+| Pressure 19 Click | [Click Here](./clicks/pressure19) | Pressure 2 Click | [Click Here](./clicks/pressure2) |
+| Pressure 20 Click | [Click Here](./clicks/pressure20) | Pressure 21 Click | [Click Here](./clicks/pressure21) |
+| Pressure 22 Click | [Click Here](./clicks/pressure22) | Pressure 23 07BA Click | [Click Here](./clicks/pressure2307ba) |
+| Pressure 23 30BA Click | [Click Here](./clicks/pressure2330ba) | Pressure 24 Click | [Click Here](./clicks/pressure24) |
+| Pressure 25 Click | [Click Here](./clicks/pressure25) | Pressure 26 Click | [Click Here](./clicks/pressure26) |
+| Pressure 27 Click | [Click Here](./clicks/pressure27) | Pressure 28 Click | [Click Here](./clicks/pressure28) |
+| Pressure 3 Click | [Click Here](./clicks/pressure3) | Pressure 4 Click | [Click Here](./clicks/pressure4) |
+| Pressure 5 Click | [Click Here](./clicks/pressure5) | Pressure 6 Click | [Click Here](./clicks/pressure6) |
+| Pressure 7 Click | [Click Here](./clicks/pressure7) | Pressure 8 Click | [Click Here](./clicks/pressure8) |
+| Pressure 9 Click | [Click Here](./clicks/pressure9) | Printer Click | [Click Here](./clicks/printer) |
+| PROFET 10A Click | [Click Here](./clicks/profet10a) | PROFET 15A Click | [Click Here](./clicks/profet15a) |
+| PROFET 2 3A Click | [Click Here](./clicks/profet23a) | PROFET 2 7A Click | [Click Here](./clicks/profet27a) |
+| Proteus-e Click | [Click Here](./clicks/proteuse) | Proteus-II Click | [Click Here](./clicks/proteusii) |
+| Proteus-III Click | [Click Here](./clicks/proteusiii) | PROTO Click | [Click Here](./clicks/proto) |
+| ProxFusion Click | [Click Here](./clicks/proxfusion) | ProxFusion 2 Click | [Click Here](./clicks/proxfusion2) |
+| ProxFusion 3 Click | [Click Here](./clicks/proxfusion3) | Proximity Click | [Click Here](./clicks/proximity) |
+| Proximity 10 Click | [Click Here](./clicks/proximity10) | Proximity 11 Click | [Click Here](./clicks/proximity11) |
+| Proximity 12 Click | [Click Here](./clicks/proximity12) | Proximity 13 Click | [Click Here](./clicks/proximity13) |
+| Proximity 14 Click | [Click Here](./clicks/proximity14) | Proximity 15 Click | [Click Here](./clicks/proximity15) |
+| Proximity 16 Click | [Click Here](./clicks/proximity16) | Proximity 17 Click | [Click Here](./clicks/proximity17) |
+| Proximity 18 Click | [Click Here](./clicks/proximity18) | Proximity 19 Click | [Click Here](./clicks/proximity19) |
+| Proximity 2 Click | [Click Here](./clicks/proximity2) | Proximity 20 Click | [Click Here](./clicks/proximity20) |
+| Proximity 21 Click | [Click Here](./clicks/proximity21) | Proximity 22 Click | [Click Here](./clicks/proximity22) |
+| Proximity 23 Click | [Click Here](./clicks/proximity23) | Proximity 24 Click | [Click Here](./clicks/proximity24) |
+| Proximity 25 Click | [Click Here](./clicks/proximity25) | Proximity 26 Click | [Click Here](./clicks/proximity26) |
+| Proximity 3 Click | [Click Here](./clicks/proximity3) | Proximity 5 Click | [Click Here](./clicks/proximity5) |
+| Proximity 6 Click | [Click Here](./clicks/proximity6) | PROXIMITY 7 Click | [Click Here](./clicks/proximity7) |
+| Proximity 8 Click | [Click Here](./clicks/proximity8) | Proximity 9 Click | [Click Here](./clicks/proximity9) |
+| PS 2 Click | [Click Here](./clicks/ps2) | PULSE Click | [Click Here](./clicks/pulse) |
+| Push Button Click | [Click Here](./clicks/pushbutton) | PWM Click | [Click Here](./clicks/pwm) |
+| PWM 2 Click | [Click Here](./clicks/pwm2) | Pwm Driver Click | [Click Here](./clicks/pwmdriver) |
+| PWR Meter Click | [Click Here](./clicks/pwrmeter) | PWR Meter 2 Click | [Click Here](./clicks/pwrmeter2) |
+| PWR Meter 3 Click | [Click Here](./clicks/pwrmeter3) | PWR Meter 3 90A Click | [Click Here](./clicks/pwrmeter390a) |
+| Qi Receiver Click | [Click Here](./clicks/qireceiver) | Qi RX Click | [Click Here](./clicks/qirx) |
+| Radar Click | [Click Here](./clicks/radar) | Radar 4 Click | [Click Here](./clicks/radar4) |
+| Radiation Click | [Click Here](./clicks/radiation) | RadioStation Click | [Click Here](./clicks/radiostation) |
+| RAK11720 IPEX Click | [Click Here](./clicks/rak11720ipex) | RAK11720 SMA Click | [Click Here](./clicks/rak11720sma) |
+| RAK4630 Click | [Click Here](./clicks/rak4630) | RAQ Click | [Click Here](./clicks/raq) |
+| RC Pulse Click | [Click Here](./clicks/rcpulse) | Rec N Play Click | [Click Here](./clicks/recnplay) |
+| Rec N Play 2 Click | [Click Here](./clicks/recnplay2) | REED Click | [Click Here](./clicks/reed) |
+| Relay Click | [Click Here](./clicks/relay) | Relay 2 Click | [Click Here](./clicks/relay2) |
+| Relay 3 Click | [Click Here](./clicks/relay3) | Relay 4 Click | [Click Here](./clicks/relay4) |
+| Relay 5 Click | [Click Here](./clicks/relay5) | Relay 6 Click | [Click Here](./clicks/relay6) |
+| Relay 7 Click | [Click Here](./clicks/relay7) | Relay 8 Click | [Click Here](./clicks/relay8) |
+| Remote Temp Click | [Click Here](./clicks/remotetemp) | Remote Temp 2 Click | [Click Here](./clicks/remotetemp2) |
+| Remote Temp 3 Click | [Click Here](./clicks/remotetemp3) | Remote Temp 4 Click | [Click Here](./clicks/remotetemp4) |
+| ReRAM Click | [Click Here](./clicks/reram) | ReRAM 2 Click | [Click Here](./clicks/reram2) |
+| RFID Click | [Click Here](./clicks/rfid) | RFID 2 Click | [Click Here](./clicks/rfid2) |
+| RF Meter Click | [Click Here](./clicks/rfmeter) | RF Meter 3 Click | [Click Here](./clicks/rfmeter3) |
+| RF Switch Click | [Click Here](./clicks/rfswitch) | RF Switch 2 Click | [Click Here](./clicks/rfswitch2) |
+| RGB Driver Click | [Click Here](./clicks/rgbdriver) | RGB Ring Click | [Click Here](./clicks/rgbring) |
+| R Meter Click | [Click Here](./clicks/rmeter) | RMS to DC Click | [Click Here](./clicks/rmstodc) |
+| RMS to DC 2 Click | [Click Here](./clicks/rmstodc2) | RN4678 Click | [Click Here](./clicks/rn4678) |
+| RN4870 Click | [Click Here](./clicks/rn4870) | RN4871 Click | [Click Here](./clicks/rn4871) |
+| RNG Click | [Click Here](./clicks/rng) | RNG 2 Click | [Click Here](./clicks/rng2) |
+| ROTARY B Click | [Click Here](./clicks/rotaryb) | Rotary B 2 Click | [Click Here](./clicks/rotaryb2) |
+| ROTARY G Click | [Click Here](./clicks/rotaryg) | ROTARY O Click | [Click Here](./clicks/rotaryo) |
+| Rotary O 2 Click | [Click Here](./clicks/rotaryo2) | ROTARY R Click | [Click Here](./clicks/rotaryr) |
+| Rotary R 2 Click | [Click Here](./clicks/rotaryr2) | Rotary RGB Click | [Click Here](./clicks/rotaryrgb) |
+| Rotary Switch Click | [Click Here](./clicks/rotaryswitch) | Rotary W 2 Click | [Click Here](./clicks/rotaryw2) |
+| ROTARY Y Click | [Click Here](./clicks/rotaryy) | RS232 Click | [Click Here](./clicks/rs232) |
+| RS232 2 Click | [Click Here](./clicks/rs2322) | RS232 3 Click | [Click Here](./clicks/rs2323) |
+| RS232 4 Click | [Click Here](./clicks/rs2324) | RS232 Isolator Click | [Click Here](./clicks/rs232isolator) |
+| RS232 Isolator 2 Click | [Click Here](./clicks/rs232isolator2) | RS232 SPI Click | [Click Here](./clicks/rs232spi) |
+| RS232 to I2C Click | [Click Here](./clicks/rs232toi2c) | RS485 2 Click | [Click Here](./clicks/rs4852) |
+| RS485 3 Click | [Click Here](./clicks/rs4853) | RS485 3V3 Click | [Click Here](./clicks/rs4853v3) |
+| RS485 4 Click | [Click Here](./clicks/rs4854) | RS485 5 Click | [Click Here](./clicks/rs4855) |
+| RS485 5V Click | [Click Here](./clicks/rs4855v) | RS485 6 Click | [Click Here](./clicks/rs4856) |
+| RS485 7 Click | [Click Here](./clicks/rs4857) | RS485 8 Click | [Click Here](./clicks/rs4858) |
+| RS485 Isolator Click | [Click Here](./clicks/rs485isolator) | RS485 Isolator 2 Click | [Click Here](./clicks/rs485isolator2) |
+| RS485 Isolator 3 Click | [Click Here](./clicks/rs485isolator3) | RS485 Isolator 4 Click | [Click Here](./clicks/rs485isolator4) |
+| RS485 Isolator 5 Click | [Click Here](./clicks/rs485isolator5) | RS Transceiver Click | [Click Here](./clicks/rstransceiver) |
+| RTC Click | [Click Here](./clicks/rtc) | RTC 10 Click | [Click Here](./clicks/rtc10) |
+| RTC 11 Click | [Click Here](./clicks/rtc11) | RTC 12 Click | [Click Here](./clicks/rtc12) |
+| RTC 13 Click | [Click Here](./clicks/rtc13) | RTC 14 Click | [Click Here](./clicks/rtc14) |
+| RTC 15 Click | [Click Here](./clicks/rtc15) | RTC 16 Click | [Click Here](./clicks/rtc16) |
+| RTC 17 Click | [Click Here](./clicks/rtc17) | RTC 18 Click | [Click Here](./clicks/rtc18) |
+| RTC 19 Click | [Click Here](./clicks/rtc19) | RTC 2 Click | [Click Here](./clicks/rtc2) |
+| RTC 20 Click | [Click Here](./clicks/rtc20) | RTC 21 Click | [Click Here](./clicks/rtc21) |
+| RTC 22 Click | [Click Here](./clicks/rtc22) | RTC 23 Click | [Click Here](./clicks/rtc23) |
+| RTC 24 Click | [Click Here](./clicks/rtc24) | RTC 25 Click | [Click Here](./clicks/rtc25) |
+| RTC 26 Click | [Click Here](./clicks/rtc26) | RTC 27 Click | [Click Here](./clicks/rtc27) |
+| RTC 3 Click | [Click Here](./clicks/rtc3) | RTC 4 Click | [Click Here](./clicks/rtc4) |
+| RTC 5 Click | [Click Here](./clicks/rtc5) | RTC 6 Click | [Click Here](./clicks/rtc6) |
+| RTC 7 Click | [Click Here](./clicks/rtc7) | RTC 8 Click | [Click Here](./clicks/rtc8) |
+| RTC 9 Click | [Click Here](./clicks/rtc9) | RTD Click | [Click Here](./clicks/rtd) |
+| RTD 2 Click | [Click Here](./clicks/rtd2) | RTD 4 Click | [Click Here](./clicks/rtd4) |
+| RTK Base Click | [Click Here](./clicks/rtkbase) | RTK Rover Click | [Click Here](./clicks/rtkrover) |
+| RTLS UWB Click | [Click Here](./clicks/rtlsuwb) | RYB080I Click | [Click Here](./clicks/ryb080i) |
+| SAML Touch Click | [Click Here](./clicks/samltouch) | Scanner Click | [Click Here](./clicks/scanner) |
+| SE051 Plug n Trust Click | [Click Here](./clicks/se051plugntrust) | Secure Click | [Click Here](./clicks/secure) |
 | Semper Flash Click | [Click Here](./clicks/semperflash) | Semper Flash 2 Click | [Click Here](./clicks/semperflash2) |
 | Serializer Click | [Click Here](./clicks/serializer) | Servo Click | [Click Here](./clicks/servo) |
 | Servo 2 Click | [Click Here](./clicks/servo2) | Servo 3 Click | [Click Here](./clicks/servo3) |

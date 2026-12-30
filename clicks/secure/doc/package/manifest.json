@@ -1,0 +1,22 @@
+{
+    "display_name": "Secure Click",
+    "name": "mikroe.click.secure",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-2522",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "Secure Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.Secure",
+                "subdir_name": "lib_secure",
+                "path": "Secure Click/data/lib_secure"
+            }
+        ]
+    }
+}

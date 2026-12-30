@@ -459,6 +459,8 @@
 *Following Click boards have been added:*
 
 + `Opto Encoder 7 Click`
++ `EtherCAT Click`
++ `Secure Click`
 
 **[BACK TO TOP](#changelog)**
 
