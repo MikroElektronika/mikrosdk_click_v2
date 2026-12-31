@@ -1,0 +1,22 @@
+{
+    "display_name": "GNSS 30 Click",
+    "name": "mikroe.click.gnss30",
+    "type": "click",
+    "version": "2.2.0",
+    "pid": "MIKROE-7124",
+    "package_changed": true,
+    "contents": {
+        "examples": [
+            {
+                "path": "GNSS 30 Click/examples/example"
+            }
+        ],
+        "libraries": [
+            {
+                "alias": "Click.GNSS30",
+                "subdir_name": "lib_gnss30",
+                "path": "GNSS 30 Click/data/lib_gnss30"
+            }
+        ]
+    }
+}
